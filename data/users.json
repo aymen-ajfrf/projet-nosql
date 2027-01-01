@@ -1,0 +1,3527 @@
+[
+  {
+    "user_id": "USR-001",
+    "username": "laurentnicole1",
+    "full_name": "Gérard-Frédéric Joly",
+    "email": "laurentnicole1@entreprise.local",
+    "role": "security_analyst",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-09",
+        "name": "read_logs",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-19",
+        "name": "audit_logs",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-126",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-047",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-196",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-002",
+    "username": "labbenicole2",
+    "full_name": "Aurore Maury-Briand",
+    "email": "labbenicole2@entreprise.local",
+    "role": "dba",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-10",
+        "name": "db_read",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-172",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-180",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-115",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-003",
+    "username": "martinezeric3",
+    "full_name": "Gabriel de Guilbert",
+    "email": "martinezeric3@entreprise.local",
+    "role": "employee",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-111",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-033",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-034",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-004",
+    "username": "michelledelahaye4",
+    "full_name": "Paulette Vasseur-Pons",
+    "email": "michelledelahaye4@entreprise.local",
+    "role": "employee",
+    "department": "RH",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-078",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-098",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-091",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-005",
+    "username": "suzanne025",
+    "full_name": "Marianne Lopes",
+    "email": "suzanne025@entreprise.local",
+    "role": "developer",
+    "department": "RH",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-05",
+        "name": "write_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-06",
+        "name": "deploy_app",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-027",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-134",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-170",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-006",
+    "username": "martinledoux6",
+    "full_name": "Caroline Morin",
+    "email": "martinledoux6@entreprise.local",
+    "role": "employee",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-089",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-056",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-007",
+    "username": "wpereira7",
+    "full_name": "Julie Bertrand",
+    "email": "wpereira7@entreprise.local",
+    "role": "employee",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-068",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-069",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-008",
+    "username": "hregnier8",
+    "full_name": "Audrey Courtois",
+    "email": "hregnier8@entreprise.local",
+    "role": "employee",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-163",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-167",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-009",
+    "username": "veronique959",
+    "full_name": "Élise-Antoinette Lambert",
+    "email": "veronique959@entreprise.local",
+    "role": "dba",
+    "department": "IT",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-11",
+        "name": "db_write",
+        "level": 4
+      },
+      {
+        "privilege_id": "PRIV-10",
+        "name": "db_read",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-123",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-199",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-131",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-010",
+    "username": "penelopecharpentier10",
+    "full_name": "Gabriel Roussel",
+    "email": "penelopecharpentier10@entreprise.local",
+    "role": "employee",
+    "department": "RH",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-116",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-097",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-123",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-011",
+    "username": "dlopes11",
+    "full_name": "Corinne Lemaître",
+    "email": "dlopes11@entreprise.local",
+    "role": "it_admin",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-16",
+        "name": "manage_users",
+        "level": 5
+      },
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-14",
+        "name": "install_software",
+        "level": 4
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-090",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-174",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-012",
+    "username": "marc4112",
+    "full_name": "Denise Joubert de la Goncalves",
+    "email": "marc4112@entreprise.local",
+    "role": "employee",
+    "department": "IT",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-161",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-155",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-145",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-013",
+    "username": "rgillet13",
+    "full_name": "Geneviève Pottier-Germain",
+    "email": "rgillet13@entreprise.local",
+    "role": "it_admin",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-18",
+        "name": "backup_operator",
+        "level": 4
+      },
+      {
+        "privilege_id": "PRIV-13",
+        "name": "restart_services",
+        "level": 4
+      },
+      {
+        "privilege_id": "PRIV-17",
+        "name": "domain_admin",
+        "level": 5
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-164",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-087",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-014",
+    "username": "rollandvalentine14",
+    "full_name": "Hugues Maréchal",
+    "email": "rollandvalentine14@entreprise.local",
+    "role": "employee",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-089",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-111",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-112",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-015",
+    "username": "christophe3915",
+    "full_name": "Frédérique Bègue",
+    "email": "christophe3915@entreprise.local",
+    "role": "employee",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-164",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-146",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-136",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-016",
+    "username": "pdelaunay16",
+    "full_name": "Claire Aubry",
+    "email": "pdelaunay16@entreprise.local",
+    "role": "employee",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-095",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-051",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-017",
+    "username": "paulvallet17",
+    "full_name": "Julie Letellier-Mary",
+    "email": "paulvallet17@entreprise.local",
+    "role": "developer",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-151",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-007",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-004",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-018",
+    "username": "zguillon18",
+    "full_name": "Geneviève Dos Santos",
+    "email": "zguillon18@entreprise.local",
+    "role": "dba",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-10",
+        "name": "db_read",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-121",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-194",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-019",
+    "username": "wrobin19",
+    "full_name": "Bertrand Brunet",
+    "email": "wrobin19@entreprise.local",
+    "role": "employee",
+    "department": "Finance",
+    "active": false,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-064",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-165",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-020",
+    "username": "sophiebazin20",
+    "full_name": "Anouk Collin",
+    "email": "sophiebazin20@entreprise.local",
+    "role": "employee",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-144",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-065",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-169",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-021",
+    "username": "dgodard21",
+    "full_name": "Jeannine de Bazin",
+    "email": "dgodard21@entreprise.local",
+    "role": "developer",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-06",
+        "name": "deploy_app",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-05",
+        "name": "write_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-125",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-142",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-150",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-022",
+    "username": "normandelise22",
+    "full_name": "Tristan-Jean Marie",
+    "email": "normandelise22@entreprise.local",
+    "role": "dba",
+    "department": "IT",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-11",
+        "name": "db_write",
+        "level": 4
+      },
+      {
+        "privilege_id": "PRIV-10",
+        "name": "db_read",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-12",
+        "name": "db_admin",
+        "level": 5
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-130",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-149",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-112",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-023",
+    "username": "bernadette2723",
+    "full_name": "Gilles Charrier",
+    "email": "bernadette2723@entreprise.local",
+    "role": "manager",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-167",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-033",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-156",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-024",
+    "username": "corinnegautier24",
+    "full_name": "Timothée Guillou de la Brunet",
+    "email": "corinnegautier24@entreprise.local",
+    "role": "employee",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-126",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-079",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-025",
+    "username": "paulette2825",
+    "full_name": "Adélaïde Le Camus",
+    "email": "paulette2825@entreprise.local",
+    "role": "employee",
+    "department": "IT",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-127",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-087",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-098",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-026",
+    "username": "marieagnes26",
+    "full_name": "Georges Boyer de la Duhamel",
+    "email": "marieagnes26@entreprise.local",
+    "role": "manager",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-136",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-079",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-048",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-027",
+    "username": "clementnath27",
+    "full_name": "Antoinette Samson",
+    "email": "clementnath27@entreprise.local",
+    "role": "employee",
+    "department": "RH",
+    "active": false,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-100",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-156",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-079",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-028",
+    "username": "gilbertdelmas28",
+    "full_name": "Danielle Aubry",
+    "email": "gilbertdelmas28@entreprise.local",
+    "role": "dba",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-12",
+        "name": "db_admin",
+        "level": 5
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-147",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-145",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-029",
+    "username": "ilecomte29",
+    "full_name": "Honoré du Leconte",
+    "email": "ilecomte29@entreprise.local",
+    "role": "employee",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-034",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-157",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-030",
+    "username": "brigitte8730",
+    "full_name": "Gérard Jean",
+    "email": "brigitte8730@entreprise.local",
+    "role": "employee",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-115",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-051",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-031",
+    "username": "maillotalphonse31",
+    "full_name": "Henriette-Geneviève Robert",
+    "email": "maillotalphonse31@entreprise.local",
+    "role": "employee",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-080",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-095",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-032",
+    "username": "neveulouise32",
+    "full_name": "Gabriel Mercier",
+    "email": "neveulouise32@entreprise.local",
+    "role": "developer",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-06",
+        "name": "deploy_app",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-112",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-005",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-026",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-033",
+    "username": "remydavid33",
+    "full_name": "Inès Le Laroche",
+    "email": "remydavid33@entreprise.local",
+    "role": "employee",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-110",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-113",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-071",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-034",
+    "username": "ibenoit34",
+    "full_name": "Sébastien Verdier",
+    "email": "ibenoit34@entreprise.local",
+    "role": "employee",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-081",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-123",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-044",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-035",
+    "username": "yberger35",
+    "full_name": "Odette Aubert",
+    "email": "yberger35@entreprise.local",
+    "role": "employee",
+    "department": "RH",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-114",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-034",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-073",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-036",
+    "username": "pereiramargaux36",
+    "full_name": "Marthe Briand",
+    "email": "pereiramargaux36@entreprise.local",
+    "role": "developer",
+    "department": "RH",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-06",
+        "name": "deploy_app",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-169",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-157",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-020",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-037",
+    "username": "ubigot37",
+    "full_name": "Yves Guibert",
+    "email": "ubigot37@entreprise.local",
+    "role": "employee",
+    "department": "IT",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-117",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-046",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-038",
+    "username": "bonnetanne38",
+    "full_name": "Catherine Menard",
+    "email": "bonnetanne38@entreprise.local",
+    "role": "it_admin",
+    "department": "RH",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-20",
+        "name": "firewall_admin",
+        "level": 5
+      },
+      {
+        "privilege_id": "PRIV-08",
+        "name": "rdp_login",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-125",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-060",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-039",
+    "username": "laurentregnier39",
+    "full_name": "Christine Briand",
+    "email": "laurentregnier39@entreprise.local",
+    "role": "employee",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-127",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-122",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-040",
+    "username": "rogerpinto40",
+    "full_name": "Auguste Pichon-Dias",
+    "email": "rogerpinto40@entreprise.local",
+    "role": "it_admin",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-18",
+        "name": "backup_operator",
+        "level": 4
+      },
+      {
+        "privilege_id": "PRIV-20",
+        "name": "firewall_admin",
+        "level": 5
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-139",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-179",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-126",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-041",
+    "username": "girardmanon41",
+    "full_name": "Agathe Morin-Chrétien",
+    "email": "girardmanon41@entreprise.local",
+    "role": "it_admin",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-16",
+        "name": "manage_users",
+        "level": 5
+      },
+      {
+        "privilege_id": "PRIV-18",
+        "name": "backup_operator",
+        "level": 4
+      },
+      {
+        "privilege_id": "PRIV-13",
+        "name": "restart_services",
+        "level": 4
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-018",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-136",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-042",
+    "username": "jacquescordier42",
+    "full_name": "Valérie Benoit",
+    "email": "jacquescordier42@entreprise.local",
+    "role": "employee",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-078",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-035",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-124",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-043",
+    "username": "klopez43",
+    "full_name": "Adélaïde Perrier",
+    "email": "klopez43@entreprise.local",
+    "role": "employee",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-070",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-103",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-113",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-044",
+    "username": "sabine7444",
+    "full_name": "Véronique Meyer",
+    "email": "sabine7444@entreprise.local",
+    "role": "employee",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-042",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-064",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-045",
+    "username": "theodorecarpentier45",
+    "full_name": "Stéphane Guyon",
+    "email": "theodorecarpentier45@entreprise.local",
+    "role": "security_analyst",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-09",
+        "name": "read_logs",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-026",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-009",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-046",
+    "username": "letellierthomas46",
+    "full_name": "André Mary",
+    "email": "letellierthomas46@entreprise.local",
+    "role": "developer",
+    "department": "IT",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-06",
+        "name": "deploy_app",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-05",
+        "name": "write_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-029",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-158",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-010",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-047",
+    "username": "hgaudin47",
+    "full_name": "Antoine Grégoire",
+    "email": "hgaudin47@entreprise.local",
+    "role": "developer",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-06",
+        "name": "deploy_app",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-162",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-008",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-127",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-048",
+    "username": "lemoinedaniel48",
+    "full_name": "Antoinette Parent de la Antoine",
+    "email": "lemoinedaniel48@entreprise.local",
+    "role": "employee",
+    "department": "RH",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-166",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-041",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-049",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-049",
+    "username": "colaspaul49",
+    "full_name": "Alice-Audrey Humbert",
+    "email": "colaspaul49@entreprise.local",
+    "role": "dba",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-12",
+        "name": "db_admin",
+        "level": 5
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-179",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-160",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-050",
+    "username": "raymond3550",
+    "full_name": "Gilles Delaunay-Payet",
+    "email": "raymond3550@entreprise.local",
+    "role": "employee",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-058",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-122",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-148",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-051",
+    "username": "celine5151",
+    "full_name": "Michel Loiseau",
+    "email": "celine5151@entreprise.local",
+    "role": "employee",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-160",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-117",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-071",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-052",
+    "username": "legrandelise52",
+    "full_name": "Philippe Le Payet",
+    "email": "legrandelise52@entreprise.local",
+    "role": "employee",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-136",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-141",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-113",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-053",
+    "username": "daniel3553",
+    "full_name": "Édouard Navarro Le Raymond",
+    "email": "daniel3553@entreprise.local",
+    "role": "employee",
+    "department": "R&D",
+    "active": false,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-123",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-146",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-145",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-054",
+    "username": "martineautherese54",
+    "full_name": "Lucy Dupré-Duval",
+    "email": "martineautherese54@entreprise.local",
+    "role": "manager",
+    "department": "RH",
+    "active": false,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-05",
+        "name": "write_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-163",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-065",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-055",
+    "username": "remyferreira55",
+    "full_name": "Robert Meyer",
+    "email": "remyferreira55@entreprise.local",
+    "role": "manager",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-05",
+        "name": "write_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-101",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-161",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-056",
+    "username": "roland9356",
+    "full_name": "Emmanuelle Torres",
+    "email": "roland9356@entreprise.local",
+    "role": "developer",
+    "department": "RH",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-126",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-020",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-018",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-057",
+    "username": "corinne7457",
+    "full_name": "Benjamin Couturier",
+    "email": "corinne7457@entreprise.local",
+    "role": "manager",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-05",
+        "name": "write_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-054",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-133",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-086",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-058",
+    "username": "cbaron58",
+    "full_name": "Jacques Pires",
+    "email": "cbaron58@entreprise.local",
+    "role": "employee",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-107",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-040",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-059",
+    "username": "luciecharles59",
+    "full_name": "Matthieu Courtois",
+    "email": "luciecharles59@entreprise.local",
+    "role": "developer",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-136",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-134",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-016",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-060",
+    "username": "aguilbert60",
+    "full_name": "Auguste Blot",
+    "email": "aguilbert60@entreprise.local",
+    "role": "employee",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-165",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-041",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-112",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-061",
+    "username": "emilieda-silva61",
+    "full_name": "Claudine Perret",
+    "email": "emilieda-silva61@entreprise.local",
+    "role": "it_admin",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-20",
+        "name": "firewall_admin",
+        "level": 5
+      },
+      {
+        "privilege_id": "PRIV-14",
+        "name": "install_software",
+        "level": 4
+      },
+      {
+        "privilege_id": "PRIV-08",
+        "name": "rdp_login",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-173",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-188",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-062",
+    "username": "augustinle-gall62",
+    "full_name": "Alice Pelletier",
+    "email": "augustinle-gall62@entreprise.local",
+    "role": "employee",
+    "department": "RH",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-131",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-068",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-064",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-063",
+    "username": "maggiemenard63",
+    "full_name": "Joseph Valette",
+    "email": "maggiemenard63@entreprise.local",
+    "role": "employee",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-133",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-159",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-064",
+    "username": "vlegendre64",
+    "full_name": "Georges Goncalves",
+    "email": "vlegendre64@entreprise.local",
+    "role": "developer",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-06",
+        "name": "deploy_app",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-143",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-131",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-065",
+    "username": "antoinettelaurent65",
+    "full_name": "Jacques Bouchet",
+    "email": "antoinettelaurent65@entreprise.local",
+    "role": "employee",
+    "department": "IT",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-141",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-113",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-053",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-066",
+    "username": "reneleroux66",
+    "full_name": "Laurent Morel",
+    "email": "reneleroux66@entreprise.local",
+    "role": "developer",
+    "department": "IT",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-05",
+        "name": "write_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-125",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-157",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-164",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-067",
+    "username": "mlouis67",
+    "full_name": "Marine Schneider",
+    "email": "mlouis67@entreprise.local",
+    "role": "developer",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-05",
+        "name": "write_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-06",
+        "name": "deploy_app",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-137",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-006",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-068",
+    "username": "mauricelaurent68",
+    "full_name": "Luc Le Lopes",
+    "email": "mauricelaurent68@entreprise.local",
+    "role": "employee",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-044",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-093",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-069",
+    "username": "leleuroger69",
+    "full_name": "Dominique Alexandre",
+    "email": "leleuroger69@entreprise.local",
+    "role": "developer",
+    "department": "R&D",
+    "active": false,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-05",
+        "name": "write_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-06",
+        "name": "deploy_app",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-120",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-138",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-070",
+    "username": "antoine1470",
+    "full_name": "Stéphane Aubry",
+    "email": "antoine1470@entreprise.local",
+    "role": "employee",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-154",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-067",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-035",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-071",
+    "username": "nicolasjeannine71",
+    "full_name": "Marie Chauveau",
+    "email": "nicolasjeannine71@entreprise.local",
+    "role": "employee",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-103",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-082",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-072",
+    "username": "bernadette9872",
+    "full_name": "Léon Verdier",
+    "email": "bernadette9872@entreprise.local",
+    "role": "employee",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-048",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-130",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-073",
+    "username": "pierrebertrand73",
+    "full_name": "Adélaïde Dijoux",
+    "email": "pierrebertrand73@entreprise.local",
+    "role": "it_admin",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-08",
+        "name": "rdp_login",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-13",
+        "name": "restart_services",
+        "level": 4
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-060",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-098",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-131",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-074",
+    "username": "aimeeperret74",
+    "full_name": "Xavier Rémy",
+    "email": "aimeeperret74@entreprise.local",
+    "role": "employee",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-081",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-159",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-075",
+    "username": "margaud1475",
+    "full_name": "Marcelle du Millet",
+    "email": "margaud1475@entreprise.local",
+    "role": "security_analyst",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-19",
+        "name": "audit_logs",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-086",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-126",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-101",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-076",
+    "username": "sgrenier76",
+    "full_name": "Charlotte Olivier-De Oliveira",
+    "email": "sgrenier76@entreprise.local",
+    "role": "employee",
+    "department": "IT",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-159",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-101",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-077",
+    "username": "vlabbe77",
+    "full_name": "Thibault Colas",
+    "email": "vlabbe77@entreprise.local",
+    "role": "developer",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-05",
+        "name": "write_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-124",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-131",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-078",
+    "username": "anne8078",
+    "full_name": "Guy Lacroix du Delorme",
+    "email": "anne8078@entreprise.local",
+    "role": "employee",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-140",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-110",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-079",
+    "username": "chantal7779",
+    "full_name": "Pierre du Guyon",
+    "email": "chantal7779@entreprise.local",
+    "role": "employee",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-169",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-082",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-080",
+    "username": "margauxclement80",
+    "full_name": "Pierre Dupré Le Morin",
+    "email": "margauxclement80@entreprise.local",
+    "role": "employee",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-112",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-048",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-081",
+    "username": "margotruiz81",
+    "full_name": "Eugène Caron-Laurent",
+    "email": "margotruiz81@entreprise.local",
+    "role": "employee",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-038",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-112",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-082",
+    "username": "moulinchristelle82",
+    "full_name": "Arnaude Pineau du Lombard",
+    "email": "moulinchristelle82@entreprise.local",
+    "role": "it_admin",
+    "department": "Finance",
+    "active": false,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-18",
+        "name": "backup_operator",
+        "level": 4
+      },
+      {
+        "privilege_id": "PRIV-15",
+        "name": "local_admin",
+        "level": 4
+      },
+      {
+        "privilege_id": "PRIV-08",
+        "name": "rdp_login",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-028",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-034",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-083",
+    "username": "michellegrenier83",
+    "full_name": "Virginie Alexandre",
+    "email": "michellegrenier83@entreprise.local",
+    "role": "employee",
+    "department": "IT",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-037",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-122",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-084",
+    "username": "williambegue84",
+    "full_name": "Bernard Merle",
+    "email": "williambegue84@entreprise.local",
+    "role": "developer",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-06",
+        "name": "deploy_app",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-05",
+        "name": "write_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-024",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-130",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-143",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-085",
+    "username": "lvasseur85",
+    "full_name": "Susan de Pascal",
+    "email": "lvasseur85@entreprise.local",
+    "role": "employee",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-034",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-100",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-136",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-086",
+    "username": "clauderiviere86",
+    "full_name": "Christiane Barthelemy",
+    "email": "clauderiviere86@entreprise.local",
+    "role": "it_admin",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-14",
+        "name": "install_software",
+        "level": 4
+      },
+      {
+        "privilege_id": "PRIV-08",
+        "name": "rdp_login",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-113",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-158",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-087",
+    "username": "olivie7987",
+    "full_name": "Pénélope du Leroux",
+    "email": "olivie7987@entreprise.local",
+    "role": "employee",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-128",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-111",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-088",
+    "username": "qlebreton88",
+    "full_name": "Timothée Baron-Gosselin",
+    "email": "qlebreton88@entreprise.local",
+    "role": "employee",
+    "department": "Ventes",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-041",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-093",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-163",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-089",
+    "username": "ptoussaint89",
+    "full_name": "Matthieu-Auguste Delannoy",
+    "email": "ptoussaint89@entreprise.local",
+    "role": "security_analyst",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-19",
+        "name": "audit_logs",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-09",
+        "name": "read_logs",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-049",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-075",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-090",
+    "username": "noel4590",
+    "full_name": "Audrey Dos Santos",
+    "email": "noel4590@entreprise.local",
+    "role": "employee",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-106",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-044",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-163",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-091",
+    "username": "nicolasjacob91",
+    "full_name": "Franck Andre",
+    "email": "nicolasjacob91@entreprise.local",
+    "role": "it_admin",
+    "department": "RH",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-08",
+        "name": "rdp_login",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-20",
+        "name": "firewall_admin",
+        "level": 5
+      },
+      {
+        "privilege_id": "PRIV-18",
+        "name": "backup_operator",
+        "level": 4
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-101",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-106",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-092",
+    "username": "vcordier92",
+    "full_name": "Suzanne Legros-Bonnet",
+    "email": "vcordier92@entreprise.local",
+    "role": "it_admin",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-18",
+        "name": "backup_operator",
+        "level": 4
+      },
+      {
+        "privilege_id": "PRIV-14",
+        "name": "install_software",
+        "level": 4
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-024",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-065",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-083",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-093",
+    "username": "victoirede-oliveira93",
+    "full_name": "Aimée Salmon",
+    "email": "victoirede-oliveira93@entreprise.local",
+    "role": "security_analyst",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-19",
+        "name": "audit_logs",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-030",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-181",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-094",
+    "username": "amartel94",
+    "full_name": "Lucy Chrétien",
+    "email": "amartel94@entreprise.local",
+    "role": "employee",
+    "department": "IT",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-127",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-128",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-095",
+    "username": "ihumbert95",
+    "full_name": "Geneviève Coulon-Vasseur",
+    "email": "ihumbert95@entreprise.local",
+    "role": "it_admin",
+    "department": "Direction",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-13",
+        "name": "restart_services",
+        "level": 4
+      },
+      {
+        "privilege_id": "PRIV-20",
+        "name": "firewall_admin",
+        "level": 5
+      },
+      {
+        "privilege_id": "PRIV-17",
+        "name": "domain_admin",
+        "level": 5
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-046",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-197",
+        "protocol": "rdp"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-096",
+    "username": "bernadette7096",
+    "full_name": "Maggie Laroche",
+    "email": "bernadette7096@entreprise.local",
+    "role": "employee",
+    "department": "Finance",
+    "active": false,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-077",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-061",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-064",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-097",
+    "username": "kramos97",
+    "full_name": "Charlotte Loiseau",
+    "email": "kramos97@entreprise.local",
+    "role": "employee",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-170",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-032",
+        "protocol": "ssh"
+      },
+      {
+        "asset_id": "AST-157",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-098",
+    "username": "carlierjeanne98",
+    "full_name": "Alexandrie-Aurélie Weiss",
+    "email": "carlierjeanne98@entreprise.local",
+    "role": "security_analyst",
+    "department": "Finance",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-09",
+        "name": "read_logs",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-19",
+        "name": "audit_logs",
+        "level": 3
+      },
+      {
+        "privilege_id": "PRIV-07",
+        "name": "ssh_login",
+        "level": 3
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-154",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-002",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-099",
+    "username": "ddufour99",
+    "full_name": "André Bertin",
+    "email": "ddufour99@entreprise.local",
+    "role": "manager",
+    "department": "IT",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-01",
+        "name": "read_own_files",
+        "level": 1
+      },
+      {
+        "privilege_id": "PRIV-04",
+        "name": "read_shared_files",
+        "level": 2
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-045",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-120",
+        "protocol": "ssh"
+      }
+    ]
+  },
+  {
+    "user_id": "USR-100",
+    "username": "nmillet100",
+    "full_name": "Marguerite Marques",
+    "email": "nmillet100@entreprise.local",
+    "role": "employee",
+    "department": "R&D",
+    "active": true,
+    "privileges": [
+      {
+        "privilege_id": "PRIV-03",
+        "name": "vpn_access",
+        "level": 2
+      },
+      {
+        "privilege_id": "PRIV-02",
+        "name": "print",
+        "level": 1
+      }
+    ],
+    "access": [
+      {
+        "asset_id": "AST-043",
+        "protocol": "rdp"
+      },
+      {
+        "asset_id": "AST-058",
+        "protocol": "rdp"
+      }
+    ]
+  }
+]

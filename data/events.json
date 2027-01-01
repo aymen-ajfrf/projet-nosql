@@ -1,0 +1,6859 @@
+[
+  {
+    "event_id": "EVT-0001",
+    "timestamp": "2026-12-01T08:20:55",
+    "type": "config_change",
+    "asset_id": "AST-156",
+    "user_id": "USR-061",
+    "source_ip": "10.0.2.62",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0002",
+    "timestamp": "2026-12-01T08:28:02",
+    "type": "login_failed",
+    "asset_id": "AST-040",
+    "user_id": "USR-025",
+    "source_ip": "10.0.3.72",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0003",
+    "timestamp": "2026-12-01T08:57:20",
+    "type": "login_success",
+    "asset_id": "AST-107",
+    "user_id": "USR-005",
+    "source_ip": "10.0.2.57",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0004",
+    "timestamp": "2026-12-01T10:07:47",
+    "type": "ids_alert",
+    "asset_id": "AST-084",
+    "user_id": null,
+    "source_ip": "10.0.3.59",
+    "details": {
+      "signature": "SQL injection",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0005",
+    "timestamp": "2026-12-01T10:41:04",
+    "type": "file_access",
+    "asset_id": "AST-002",
+    "user_id": "USR-047",
+    "source_ip": "10.0.3.13",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0006",
+    "timestamp": "2026-12-01T11:30:48",
+    "type": "login_success",
+    "asset_id": "AST-078",
+    "user_id": "USR-086",
+    "source_ip": "10.0.1.87",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0007",
+    "timestamp": "2026-12-01T11:33:58",
+    "type": "login_success",
+    "asset_id": "AST-058",
+    "user_id": "USR-036",
+    "source_ip": "10.0.4.38",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0008",
+    "timestamp": "2026-12-01T11:35:34",
+    "type": "login_success",
+    "asset_id": "AST-194",
+    "user_id": "USR-069",
+    "source_ip": "10.0.2.74",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0009",
+    "timestamp": "2026-12-01T12:08:53",
+    "type": "ids_alert",
+    "asset_id": "AST-197",
+    "user_id": null,
+    "source_ip": "10.0.4.32",
+    "details": {
+      "signature": "Port scan",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0010",
+    "timestamp": "2026-12-01T12:59:10",
+    "type": "login_failed",
+    "asset_id": "AST-091",
+    "user_id": "USR-019",
+    "source_ip": "10.0.3.57",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0011",
+    "timestamp": "2026-12-01T14:15:21",
+    "type": "login_failed",
+    "asset_id": "AST-095",
+    "user_id": "USR-067",
+    "source_ip": "10.0.3.62",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0012",
+    "timestamp": "2026-12-01T23:21:10",
+    "type": "file_access",
+    "asset_id": "AST-052",
+    "user_id": "USR-012",
+    "source_ip": "10.0.1.11",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0013",
+    "timestamp": "2026-12-01T23:48:48",
+    "type": "login_failed",
+    "asset_id": "AST-153",
+    "user_id": "USR-095",
+    "source_ip": "10.0.4.47",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0014",
+    "timestamp": "2026-12-02T02:40:13",
+    "type": "ids_alert",
+    "asset_id": "AST-152",
+    "user_id": null,
+    "source_ip": "10.0.4.74",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0015",
+    "timestamp": "2026-12-02T03:15:15",
+    "type": "login_success",
+    "asset_id": "AST-149",
+    "user_id": "USR-098",
+    "source_ip": "10.0.2.34",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0016",
+    "timestamp": "2026-12-02T03:24:13",
+    "type": "file_access",
+    "asset_id": "AST-050",
+    "user_id": "USR-087",
+    "source_ip": "10.0.3.81",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0017",
+    "timestamp": "2026-12-02T03:56:59",
+    "type": "login_failed",
+    "asset_id": "AST-169",
+    "user_id": "USR-021",
+    "source_ip": "10.0.4.53",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0018",
+    "timestamp": "2026-12-02T04:11:48",
+    "type": "file_access",
+    "asset_id": "AST-178",
+    "user_id": "USR-024",
+    "source_ip": "10.0.4.50",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0019",
+    "timestamp": "2026-12-02T06:45:40",
+    "type": "login_success",
+    "asset_id": "AST-190",
+    "user_id": "USR-075",
+    "source_ip": "10.0.3.58",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0020",
+    "timestamp": "2026-12-02T06:58:49",
+    "type": "login_failed",
+    "asset_id": "AST-068",
+    "user_id": "USR-028",
+    "source_ip": "10.0.4.37",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0021",
+    "timestamp": "2026-12-02T09:01:29",
+    "type": "login_failed",
+    "asset_id": "AST-073",
+    "user_id": "USR-042",
+    "source_ip": "10.0.1.26",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0022",
+    "timestamp": "2026-12-02T09:11:46",
+    "type": "file_access",
+    "asset_id": "AST-114",
+    "user_id": "USR-059",
+    "source_ip": "10.0.2.81",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0023",
+    "timestamp": "2026-12-02T13:52:37",
+    "type": "login_success",
+    "asset_id": "AST-131",
+    "user_id": "USR-037",
+    "source_ip": "10.0.1.48",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0024",
+    "timestamp": "2026-12-02T16:43:37",
+    "type": "ids_alert",
+    "asset_id": "AST-101",
+    "user_id": null,
+    "source_ip": "10.0.2.45",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0025",
+    "timestamp": "2026-12-02T19:27:12",
+    "type": "ids_alert",
+    "asset_id": "AST-124",
+    "user_id": null,
+    "source_ip": "10.0.1.49",
+    "details": {
+      "signature": "SQL injection",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0026",
+    "timestamp": "2026-12-02T20:07:45",
+    "type": "login_failed",
+    "asset_id": "AST-181",
+    "user_id": "USR-049",
+    "source_ip": "10.0.2.36",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0027",
+    "timestamp": "2026-12-02T20:57:45",
+    "type": "ids_alert",
+    "asset_id": "AST-097",
+    "user_id": null,
+    "source_ip": "10.0.3.22",
+    "details": {
+      "signature": "SQL injection",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0028",
+    "timestamp": "2026-12-02T23:23:27",
+    "type": "file_access",
+    "asset_id": "AST-132",
+    "user_id": "USR-046",
+    "source_ip": "10.0.4.58",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0029",
+    "timestamp": "2026-12-03T00:04:30",
+    "type": "login_failed",
+    "asset_id": "AST-030",
+    "user_id": "USR-064",
+    "source_ip": "10.0.3.81",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0030",
+    "timestamp": "2026-12-03T00:49:37",
+    "type": "login_success",
+    "asset_id": "AST-054",
+    "user_id": "USR-065",
+    "source_ip": "10.0.1.19",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0031",
+    "timestamp": "2026-12-03T01:07:16",
+    "type": "login_success",
+    "asset_id": "AST-059",
+    "user_id": "USR-024",
+    "source_ip": "10.0.3.30",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0032",
+    "timestamp": "2026-12-03T02:41:24",
+    "type": "login_failed",
+    "asset_id": "AST-110",
+    "user_id": "USR-012",
+    "source_ip": "10.0.3.69",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0033",
+    "timestamp": "2026-12-03T02:57:51",
+    "type": "login_success",
+    "asset_id": "AST-165",
+    "user_id": "USR-098",
+    "source_ip": "10.0.4.46",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0034",
+    "timestamp": "2026-12-03T03:00:54",
+    "type": "config_change",
+    "asset_id": "AST-187",
+    "user_id": "USR-081",
+    "source_ip": "10.0.2.56",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0035",
+    "timestamp": "2026-12-03T03:22:49",
+    "type": "login_failed",
+    "asset_id": "AST-056",
+    "user_id": "USR-092",
+    "source_ip": "10.0.2.66",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0036",
+    "timestamp": "2026-12-03T04:36:49",
+    "type": "privilege_escalation",
+    "asset_id": "AST-034",
+    "user_id": "USR-038",
+    "source_ip": "10.0.1.34",
+    "details": {
+      "from_level": 3,
+      "to_level": 5
+    }
+  },
+  {
+    "event_id": "EVT-0037",
+    "timestamp": "2026-12-03T05:59:50",
+    "type": "login_success",
+    "asset_id": "AST-016",
+    "user_id": "USR-083",
+    "source_ip": "10.0.2.74",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0038",
+    "timestamp": "2026-12-03T06:47:25",
+    "type": "file_access",
+    "asset_id": "AST-076",
+    "user_id": "USR-042",
+    "source_ip": "10.0.1.55",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0039",
+    "timestamp": "2026-12-03T06:59:46",
+    "type": "config_change",
+    "asset_id": "AST-039",
+    "user_id": "USR-074",
+    "source_ip": "10.0.3.63",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0040",
+    "timestamp": "2026-12-03T07:17:15",
+    "type": "login_success",
+    "asset_id": "AST-061",
+    "user_id": "USR-038",
+    "source_ip": "10.0.2.45",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0041",
+    "timestamp": "2026-12-03T08:24:29",
+    "type": "login_failed",
+    "asset_id": "AST-101",
+    "user_id": "USR-022",
+    "source_ip": "10.0.3.29",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0042",
+    "timestamp": "2026-12-03T08:56:00",
+    "type": "config_change",
+    "asset_id": "AST-053",
+    "user_id": "USR-012",
+    "source_ip": "10.0.4.11",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0043",
+    "timestamp": "2026-12-03T09:37:36",
+    "type": "login_success",
+    "asset_id": "AST-141",
+    "user_id": "USR-045",
+    "source_ip": "10.0.4.71",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0044",
+    "timestamp": "2026-12-03T10:15:51",
+    "type": "privilege_escalation",
+    "asset_id": "AST-106",
+    "user_id": "USR-011",
+    "source_ip": "10.0.4.26",
+    "details": {
+      "from_level": 2,
+      "to_level": 4
+    }
+  },
+  {
+    "event_id": "EVT-0045",
+    "timestamp": "2026-12-03T10:22:00",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0046",
+    "timestamp": "2026-12-03T10:22:02",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0047",
+    "timestamp": "2026-12-03T10:22:03",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0048",
+    "timestamp": "2026-12-03T10:22:04",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0049",
+    "timestamp": "2026-12-03T10:22:06",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0050",
+    "timestamp": "2026-12-03T10:22:07",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0051",
+    "timestamp": "2026-12-03T10:22:10",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0052",
+    "timestamp": "2026-12-03T10:22:10",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0053",
+    "timestamp": "2026-12-03T10:22:12",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0054",
+    "timestamp": "2026-12-03T10:22:15",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0055",
+    "timestamp": "2026-12-03T10:22:16",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0056",
+    "timestamp": "2026-12-03T10:22:18",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0057",
+    "timestamp": "2026-12-03T10:22:18",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0058",
+    "timestamp": "2026-12-03T10:22:18",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0059",
+    "timestamp": "2026-12-03T10:22:20",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0060",
+    "timestamp": "2026-12-03T10:22:21",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0061",
+    "timestamp": "2026-12-03T10:22:22",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0062",
+    "timestamp": "2026-12-03T10:22:22",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0063",
+    "timestamp": "2026-12-03T10:22:38",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0064",
+    "timestamp": "2026-12-03T10:22:39",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0065",
+    "timestamp": "2026-12-03T10:22:42",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0066",
+    "timestamp": "2026-12-03T10:22:48",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0067",
+    "timestamp": "2026-12-03T10:22:48",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0068",
+    "timestamp": "2026-12-03T10:22:51",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0069",
+    "timestamp": "2026-12-03T10:23:09",
+    "type": "login_failed",
+    "asset_id": "AST-024",
+    "user_id": "USR-062",
+    "source_ip": "45.155.205.33",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0070",
+    "timestamp": "2026-12-03T12:20:26",
+    "type": "login_failed",
+    "asset_id": "AST-169",
+    "user_id": "USR-087",
+    "source_ip": "10.0.2.60",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0071",
+    "timestamp": "2026-12-03T13:32:55",
+    "type": "login_success",
+    "asset_id": "AST-157",
+    "user_id": "USR-078",
+    "source_ip": "10.0.4.22",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0072",
+    "timestamp": "2026-12-03T14:01:34",
+    "type": "login_failed",
+    "asset_id": "AST-137",
+    "user_id": "USR-066",
+    "source_ip": "10.0.4.75",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0073",
+    "timestamp": "2026-12-03T16:34:22",
+    "type": "config_change",
+    "asset_id": "AST-066",
+    "user_id": "USR-039",
+    "source_ip": "10.0.3.36",
+    "details": {
+      "change": "firewall_rule"
+    }
+  },
+  {
+    "event_id": "EVT-0074",
+    "timestamp": "2026-12-03T17:45:07",
+    "type": "login_failed",
+    "asset_id": "AST-081",
+    "user_id": "USR-071",
+    "source_ip": "10.0.4.70",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0075",
+    "timestamp": "2026-12-03T17:50:05",
+    "type": "login_success",
+    "asset_id": "AST-155",
+    "user_id": "USR-032",
+    "source_ip": "10.0.1.78",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0076",
+    "timestamp": "2026-12-03T18:11:55",
+    "type": "login_success",
+    "asset_id": "AST-076",
+    "user_id": "USR-021",
+    "source_ip": "10.0.3.55",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0077",
+    "timestamp": "2026-12-03T20:23:15",
+    "type": "login_success",
+    "asset_id": "AST-023",
+    "user_id": "USR-015",
+    "source_ip": "10.0.2.24",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0078",
+    "timestamp": "2026-12-03T22:32:08",
+    "type": "login_success",
+    "asset_id": "AST-037",
+    "user_id": "USR-058",
+    "source_ip": "10.0.2.77",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0079",
+    "timestamp": "2026-12-03T23:23:02",
+    "type": "login_success",
+    "asset_id": "AST-154",
+    "user_id": "USR-055",
+    "source_ip": "10.0.3.88",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0080",
+    "timestamp": "2026-12-04T01:08:11",
+    "type": "file_access",
+    "asset_id": "AST-054",
+    "user_id": "USR-094",
+    "source_ip": "10.0.1.31",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0081",
+    "timestamp": "2026-12-04T01:37:41",
+    "type": "login_success",
+    "asset_id": "AST-142",
+    "user_id": "USR-053",
+    "source_ip": "10.0.1.62",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0082",
+    "timestamp": "2026-12-04T02:55:50",
+    "type": "ids_alert",
+    "asset_id": "AST-025",
+    "user_id": null,
+    "source_ip": "10.0.4.69",
+    "details": {
+      "signature": "Port scan",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0083",
+    "timestamp": "2026-12-04T03:55:16",
+    "type": "login_success",
+    "asset_id": "AST-015",
+    "user_id": "USR-096",
+    "source_ip": "10.0.4.21",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0084",
+    "timestamp": "2026-12-04T06:25:00",
+    "type": "config_change",
+    "asset_id": "AST-073",
+    "user_id": "USR-046",
+    "source_ip": "10.0.3.25",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0085",
+    "timestamp": "2026-12-04T09:11:38",
+    "type": "file_access",
+    "asset_id": "AST-011",
+    "user_id": "USR-026",
+    "source_ip": "10.0.1.70",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0086",
+    "timestamp": "2026-12-04T11:36:59",
+    "type": "login_success",
+    "asset_id": "AST-066",
+    "user_id": "USR-012",
+    "source_ip": "10.0.2.46",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0087",
+    "timestamp": "2026-12-04T12:49:00",
+    "type": "ids_alert",
+    "asset_id": "AST-039",
+    "user_id": null,
+    "source_ip": "10.0.4.14",
+    "details": {
+      "signature": "Malware beacon",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0088",
+    "timestamp": "2026-12-04T14:02:51",
+    "type": "login_success",
+    "asset_id": "AST-109",
+    "user_id": "USR-003",
+    "source_ip": "10.0.2.66",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0089",
+    "timestamp": "2026-12-04T15:29:48",
+    "type": "login_success",
+    "asset_id": "AST-026",
+    "user_id": "USR-063",
+    "source_ip": "10.0.3.73",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0090",
+    "timestamp": "2026-12-04T16:27:42",
+    "type": "config_change",
+    "asset_id": "AST-102",
+    "user_id": "USR-055",
+    "source_ip": "10.0.2.23",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0091",
+    "timestamp": "2026-12-04T16:44:00",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0092",
+    "timestamp": "2026-12-04T16:44:01",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0093",
+    "timestamp": "2026-12-04T16:44:04",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0094",
+    "timestamp": "2026-12-04T16:44:06",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0095",
+    "timestamp": "2026-12-04T16:44:07",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0096",
+    "timestamp": "2026-12-04T16:44:11",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0097",
+    "timestamp": "2026-12-04T16:44:12",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0098",
+    "timestamp": "2026-12-04T16:44:15",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0099",
+    "timestamp": "2026-12-04T16:44:17",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0100",
+    "timestamp": "2026-12-04T16:44:18",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0101",
+    "timestamp": "2026-12-04T16:44:18",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0102",
+    "timestamp": "2026-12-04T16:44:20",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0103",
+    "timestamp": "2026-12-04T16:44:24",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0104",
+    "timestamp": "2026-12-04T16:44:24",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0105",
+    "timestamp": "2026-12-04T16:44:26",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0106",
+    "timestamp": "2026-12-04T16:44:28",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0107",
+    "timestamp": "2026-12-04T16:44:30",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0108",
+    "timestamp": "2026-12-04T16:44:32",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0109",
+    "timestamp": "2026-12-04T16:44:36",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0110",
+    "timestamp": "2026-12-04T16:44:36",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0111",
+    "timestamp": "2026-12-04T16:44:38",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0112",
+    "timestamp": "2026-12-04T16:44:40",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0113",
+    "timestamp": "2026-12-04T16:44:42",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0114",
+    "timestamp": "2026-12-04T16:44:44",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0115",
+    "timestamp": "2026-12-04T16:45:09",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0116",
+    "timestamp": "2026-12-04T16:45:30",
+    "type": "login_success",
+    "asset_id": "AST-022",
+    "user_id": "USR-086",
+    "source_ip": "91.240.118.50",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0117",
+    "timestamp": "2026-12-04T18:04:35",
+    "type": "login_success",
+    "asset_id": "AST-022",
+    "user_id": "USR-049",
+    "source_ip": "10.0.1.53",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0118",
+    "timestamp": "2026-12-04T18:05:52",
+    "type": "config_change",
+    "asset_id": "AST-164",
+    "user_id": "USR-051",
+    "source_ip": "10.0.4.31",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0119",
+    "timestamp": "2026-12-04T19:58:21",
+    "type": "login_failed",
+    "asset_id": "AST-049",
+    "user_id": "USR-061",
+    "source_ip": "10.0.4.48",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0120",
+    "timestamp": "2026-12-04T20:21:54",
+    "type": "file_access",
+    "asset_id": "AST-159",
+    "user_id": "USR-080",
+    "source_ip": "10.0.1.68",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0121",
+    "timestamp": "2026-12-04T22:47:45",
+    "type": "config_change",
+    "asset_id": "AST-128",
+    "user_id": "USR-041",
+    "source_ip": "10.0.3.76",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0122",
+    "timestamp": "2026-12-04T23:08:43",
+    "type": "login_success",
+    "asset_id": "AST-156",
+    "user_id": "USR-063",
+    "source_ip": "10.0.4.48",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0123",
+    "timestamp": "2026-12-05T02:17:01",
+    "type": "login_success",
+    "asset_id": "AST-190",
+    "user_id": "USR-065",
+    "source_ip": "10.0.2.13",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0124",
+    "timestamp": "2026-12-05T02:21:52",
+    "type": "config_change",
+    "asset_id": "AST-020",
+    "user_id": "USR-097",
+    "source_ip": "10.0.3.62",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0125",
+    "timestamp": "2026-12-05T02:45:59",
+    "type": "config_change",
+    "asset_id": "AST-046",
+    "user_id": "USR-007",
+    "source_ip": "10.0.3.85",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0126",
+    "timestamp": "2026-12-05T05:02:19",
+    "type": "login_failed",
+    "asset_id": "AST-123",
+    "user_id": "USR-009",
+    "source_ip": "10.0.4.45",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0127",
+    "timestamp": "2026-12-05T06:13:48",
+    "type": "file_access",
+    "asset_id": "AST-194",
+    "user_id": "USR-015",
+    "source_ip": "10.0.1.81",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0128",
+    "timestamp": "2026-12-05T07:03:57",
+    "type": "file_access",
+    "asset_id": "AST-160",
+    "user_id": "USR-070",
+    "source_ip": "10.0.4.74",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0129",
+    "timestamp": "2026-12-05T07:09:45",
+    "type": "file_access",
+    "asset_id": "AST-187",
+    "user_id": "USR-012",
+    "source_ip": "10.0.3.28",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0130",
+    "timestamp": "2026-12-05T08:25:00",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0131",
+    "timestamp": "2026-12-05T08:25:02",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0132",
+    "timestamp": "2026-12-05T08:25:02",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0133",
+    "timestamp": "2026-12-05T08:25:05",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0134",
+    "timestamp": "2026-12-05T08:25:06",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0135",
+    "timestamp": "2026-12-05T08:25:06",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0136",
+    "timestamp": "2026-12-05T08:25:08",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0137",
+    "timestamp": "2026-12-05T08:25:18",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0138",
+    "timestamp": "2026-12-05T08:25:20",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0139",
+    "timestamp": "2026-12-05T08:25:21",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0140",
+    "timestamp": "2026-12-05T08:25:24",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0141",
+    "timestamp": "2026-12-05T08:25:24",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0142",
+    "timestamp": "2026-12-05T08:25:26",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0143",
+    "timestamp": "2026-12-05T08:25:27",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0144",
+    "timestamp": "2026-12-05T08:25:28",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0145",
+    "timestamp": "2026-12-05T08:25:30",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0146",
+    "timestamp": "2026-12-05T08:25:33",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0147",
+    "timestamp": "2026-12-05T08:25:36",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0148",
+    "timestamp": "2026-12-05T08:25:42",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0149",
+    "timestamp": "2026-12-05T08:25:44",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0150",
+    "timestamp": "2026-12-05T08:25:48",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0151",
+    "timestamp": "2026-12-05T08:25:51",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0152",
+    "timestamp": "2026-12-05T08:25:57",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0153",
+    "timestamp": "2026-12-05T08:26:00",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0154",
+    "timestamp": "2026-12-05T08:26:09",
+    "type": "login_failed",
+    "asset_id": "AST-018",
+    "user_id": "USR-039",
+    "source_ip": "185.220.101.7",
+    "details": {
+      "method": "ssh",
+      "reason": "bad_password"
+    }
+  },
+  {
+    "event_id": "EVT-0155",
+    "timestamp": "2026-12-05T09:03:04",
+    "type": "login_failed",
+    "asset_id": "AST-028",
+    "user_id": "USR-042",
+    "source_ip": "10.0.1.68",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0156",
+    "timestamp": "2026-12-05T09:04:55",
+    "type": "login_failed",
+    "asset_id": "AST-060",
+    "user_id": "USR-081",
+    "source_ip": "10.0.1.16",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0157",
+    "timestamp": "2026-12-05T11:20:27",
+    "type": "ids_alert",
+    "asset_id": "AST-037",
+    "user_id": null,
+    "source_ip": "10.0.2.85",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0158",
+    "timestamp": "2026-12-05T11:37:13",
+    "type": "privilege_escalation",
+    "asset_id": "AST-077",
+    "user_id": "USR-074",
+    "source_ip": "10.0.3.18",
+    "details": {
+      "from_level": 3,
+      "to_level": 4
+    }
+  },
+  {
+    "event_id": "EVT-0159",
+    "timestamp": "2026-12-05T12:39:09",
+    "type": "login_failed",
+    "asset_id": "AST-123",
+    "user_id": "USR-039",
+    "source_ip": "10.0.3.41",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0160",
+    "timestamp": "2026-12-05T13:22:01",
+    "type": "ids_alert",
+    "asset_id": "AST-139",
+    "user_id": null,
+    "source_ip": "10.0.4.49",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0161",
+    "timestamp": "2026-12-05T17:28:51",
+    "type": "login_success",
+    "asset_id": "AST-136",
+    "user_id": "USR-056",
+    "source_ip": "10.0.1.50",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0162",
+    "timestamp": "2026-12-05T19:10:12",
+    "type": "login_success",
+    "asset_id": "AST-197",
+    "user_id": "USR-012",
+    "source_ip": "10.0.4.31",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0163",
+    "timestamp": "2026-12-05T20:51:49",
+    "type": "login_success",
+    "asset_id": "AST-110",
+    "user_id": "USR-050",
+    "source_ip": "10.0.3.38",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0164",
+    "timestamp": "2026-12-05T21:17:53",
+    "type": "file_access",
+    "asset_id": "AST-041",
+    "user_id": "USR-004",
+    "source_ip": "10.0.2.20",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0165",
+    "timestamp": "2026-12-05T23:42:12",
+    "type": "login_success",
+    "asset_id": "AST-127",
+    "user_id": "USR-049",
+    "source_ip": "10.0.2.86",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0166",
+    "timestamp": "2026-12-06T00:03:00",
+    "type": "login_failed",
+    "asset_id": "AST-159",
+    "user_id": "USR-088",
+    "source_ip": "10.0.3.75",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0167",
+    "timestamp": "2026-12-06T00:33:09",
+    "type": "config_change",
+    "asset_id": "AST-131",
+    "user_id": "USR-036",
+    "source_ip": "10.0.1.25",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0168",
+    "timestamp": "2026-12-06T01:26:24",
+    "type": "file_access",
+    "asset_id": "AST-112",
+    "user_id": "USR-048",
+    "source_ip": "10.0.1.73",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0169",
+    "timestamp": "2026-12-06T01:29:30",
+    "type": "file_access",
+    "asset_id": "AST-022",
+    "user_id": "USR-026",
+    "source_ip": "10.0.4.30",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0170",
+    "timestamp": "2026-12-06T02:02:02",
+    "type": "login_success",
+    "asset_id": "AST-176",
+    "user_id": "USR-092",
+    "source_ip": "10.0.1.47",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0171",
+    "timestamp": "2026-12-06T02:03:07",
+    "type": "login_success",
+    "asset_id": "AST-029",
+    "user_id": "USR-067",
+    "source_ip": "10.0.3.46",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0172",
+    "timestamp": "2026-12-06T05:01:35",
+    "type": "file_access",
+    "asset_id": "AST-008",
+    "user_id": "USR-048",
+    "source_ip": "10.0.2.49",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0173",
+    "timestamp": "2026-12-06T06:55:17",
+    "type": "ids_alert",
+    "asset_id": "AST-023",
+    "user_id": null,
+    "source_ip": "10.0.1.15",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0174",
+    "timestamp": "2026-12-06T07:18:34",
+    "type": "login_success",
+    "asset_id": "AST-040",
+    "user_id": "USR-061",
+    "source_ip": "10.0.2.50",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0175",
+    "timestamp": "2026-12-06T09:10:02",
+    "type": "login_success",
+    "asset_id": "AST-173",
+    "user_id": "USR-071",
+    "source_ip": "10.0.4.13",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0176",
+    "timestamp": "2026-12-06T09:59:25",
+    "type": "ids_alert",
+    "asset_id": "AST-104",
+    "user_id": null,
+    "source_ip": "10.0.3.64",
+    "details": {
+      "signature": "Port scan",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0177",
+    "timestamp": "2026-12-06T11:11:50",
+    "type": "login_success",
+    "asset_id": "AST-053",
+    "user_id": "USR-084",
+    "source_ip": "10.0.3.14",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0178",
+    "timestamp": "2026-12-06T11:49:02",
+    "type": "ids_alert",
+    "asset_id": "AST-108",
+    "user_id": null,
+    "source_ip": "10.0.4.15",
+    "details": {
+      "signature": "Lateral movement",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0179",
+    "timestamp": "2026-12-06T12:53:27",
+    "type": "login_failed",
+    "asset_id": "AST-046",
+    "user_id": "USR-048",
+    "source_ip": "10.0.2.72",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0180",
+    "timestamp": "2026-12-06T17:31:53",
+    "type": "login_success",
+    "asset_id": "AST-051",
+    "user_id": "USR-003",
+    "source_ip": "10.0.1.12",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0181",
+    "timestamp": "2026-12-06T20:34:02",
+    "type": "login_success",
+    "asset_id": "AST-193",
+    "user_id": "USR-050",
+    "source_ip": "10.0.4.71",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0182",
+    "timestamp": "2026-12-06T23:16:49",
+    "type": "ids_alert",
+    "asset_id": "AST-131",
+    "user_id": null,
+    "source_ip": "10.0.2.50",
+    "details": {
+      "signature": "Lateral movement",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0183",
+    "timestamp": "2026-12-06T23:55:31",
+    "type": "login_success",
+    "asset_id": "AST-082",
+    "user_id": "USR-067",
+    "source_ip": "10.0.2.22",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0184",
+    "timestamp": "2026-12-07T00:00:27",
+    "type": "login_failed",
+    "asset_id": "AST-179",
+    "user_id": "USR-076",
+    "source_ip": "10.0.1.33",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0185",
+    "timestamp": "2026-12-07T03:11:05",
+    "type": "login_failed",
+    "asset_id": "AST-096",
+    "user_id": "USR-085",
+    "source_ip": "10.0.4.18",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0186",
+    "timestamp": "2026-12-07T06:23:06",
+    "type": "file_access",
+    "asset_id": "AST-171",
+    "user_id": "USR-044",
+    "source_ip": "10.0.3.56",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0187",
+    "timestamp": "2026-12-07T06:56:35",
+    "type": "file_access",
+    "asset_id": "AST-165",
+    "user_id": "USR-083",
+    "source_ip": "10.0.4.27",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0188",
+    "timestamp": "2026-12-07T11:16:32",
+    "type": "privilege_escalation",
+    "asset_id": "AST-182",
+    "user_id": "USR-046",
+    "source_ip": "10.0.3.38",
+    "details": {
+      "from_level": 1,
+      "to_level": 5
+    }
+  },
+  {
+    "event_id": "EVT-0189",
+    "timestamp": "2026-12-07T13:09:28",
+    "type": "file_access",
+    "asset_id": "AST-061",
+    "user_id": "USR-005",
+    "source_ip": "10.0.3.37",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0190",
+    "timestamp": "2026-12-07T13:37:37",
+    "type": "login_failed",
+    "asset_id": "AST-042",
+    "user_id": "USR-014",
+    "source_ip": "10.0.2.34",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0191",
+    "timestamp": "2026-12-07T14:12:18",
+    "type": "ids_alert",
+    "asset_id": "AST-062",
+    "user_id": null,
+    "source_ip": "10.0.1.23",
+    "details": {
+      "signature": "Lateral movement",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0192",
+    "timestamp": "2026-12-07T14:44:19",
+    "type": "file_access",
+    "asset_id": "AST-088",
+    "user_id": "USR-024",
+    "source_ip": "10.0.1.87",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0193",
+    "timestamp": "2026-12-07T14:46:20",
+    "type": "privilege_escalation",
+    "asset_id": "AST-194",
+    "user_id": "USR-018",
+    "source_ip": "10.0.4.47",
+    "details": {
+      "from_level": 3,
+      "to_level": 5
+    }
+  },
+  {
+    "event_id": "EVT-0194",
+    "timestamp": "2026-12-07T16:29:04",
+    "type": "login_success",
+    "asset_id": "AST-099",
+    "user_id": "USR-037",
+    "source_ip": "10.0.3.77",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0195",
+    "timestamp": "2026-12-07T17:26:46",
+    "type": "login_failed",
+    "asset_id": "AST-108",
+    "user_id": "USR-068",
+    "source_ip": "10.0.2.16",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0196",
+    "timestamp": "2026-12-07T18:17:02",
+    "type": "file_access",
+    "asset_id": "AST-042",
+    "user_id": "USR-080",
+    "source_ip": "10.0.1.71",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0197",
+    "timestamp": "2026-12-07T18:27:44",
+    "type": "login_failed",
+    "asset_id": "AST-020",
+    "user_id": "USR-069",
+    "source_ip": "10.0.3.16",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0198",
+    "timestamp": "2026-12-07T19:26:58",
+    "type": "file_access",
+    "asset_id": "AST-102",
+    "user_id": "USR-065",
+    "source_ip": "10.0.4.55",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0199",
+    "timestamp": "2026-12-07T22:34:41",
+    "type": "login_failed",
+    "asset_id": "AST-033",
+    "user_id": "USR-096",
+    "source_ip": "10.0.1.38",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0200",
+    "timestamp": "2026-12-07T23:00:59",
+    "type": "file_access",
+    "asset_id": "AST-017",
+    "user_id": "USR-082",
+    "source_ip": "10.0.3.46",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0201",
+    "timestamp": "2026-12-08T00:44:26",
+    "type": "ids_alert",
+    "asset_id": "AST-083",
+    "user_id": null,
+    "source_ip": "10.0.3.12",
+    "details": {
+      "signature": "Port scan",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0202",
+    "timestamp": "2026-12-08T01:19:14",
+    "type": "file_access",
+    "asset_id": "AST-018",
+    "user_id": "USR-044",
+    "source_ip": "10.0.4.86",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0203",
+    "timestamp": "2026-12-08T01:20:19",
+    "type": "login_success",
+    "asset_id": "AST-155",
+    "user_id": "USR-063",
+    "source_ip": "10.0.1.45",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0204",
+    "timestamp": "2026-12-08T01:49:35",
+    "type": "login_success",
+    "asset_id": "AST-095",
+    "user_id": "USR-066",
+    "source_ip": "10.0.4.59",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0205",
+    "timestamp": "2026-12-08T03:01:03",
+    "type": "ids_alert",
+    "asset_id": "AST-011",
+    "user_id": null,
+    "source_ip": "10.0.1.58",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0206",
+    "timestamp": "2026-12-08T03:23:23",
+    "type": "login_success",
+    "asset_id": "AST-034",
+    "user_id": "USR-025",
+    "source_ip": "10.0.4.57",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0207",
+    "timestamp": "2026-12-08T05:44:24",
+    "type": "login_success",
+    "asset_id": "AST-028",
+    "user_id": "USR-009",
+    "source_ip": "10.0.1.49",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0208",
+    "timestamp": "2026-12-08T06:51:57",
+    "type": "login_failed",
+    "asset_id": "AST-020",
+    "user_id": "USR-066",
+    "source_ip": "10.0.2.22",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0209",
+    "timestamp": "2026-12-08T09:02:08",
+    "type": "login_success",
+    "asset_id": "AST-177",
+    "user_id": "USR-083",
+    "source_ip": "10.0.1.45",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0210",
+    "timestamp": "2026-12-08T12:08:04",
+    "type": "privilege_escalation",
+    "asset_id": "AST-061",
+    "user_id": "USR-052",
+    "source_ip": "10.0.2.34",
+    "details": {
+      "from_level": 1,
+      "to_level": 4
+    }
+  },
+  {
+    "event_id": "EVT-0211",
+    "timestamp": "2026-12-08T15:19:49",
+    "type": "login_failed",
+    "asset_id": "AST-116",
+    "user_id": "USR-075",
+    "source_ip": "10.0.3.82",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0212",
+    "timestamp": "2026-12-08T15:38:41",
+    "type": "login_success",
+    "asset_id": "AST-014",
+    "user_id": "USR-083",
+    "source_ip": "10.0.1.10",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0213",
+    "timestamp": "2026-12-08T17:48:00",
+    "type": "ids_alert",
+    "asset_id": "AST-164",
+    "user_id": null,
+    "source_ip": "10.0.1.82",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0214",
+    "timestamp": "2026-12-08T23:15:38",
+    "type": "file_access",
+    "asset_id": "AST-091",
+    "user_id": "USR-044",
+    "source_ip": "10.0.4.61",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0215",
+    "timestamp": "2026-12-08T23:23:46",
+    "type": "login_failed",
+    "asset_id": "AST-192",
+    "user_id": "USR-096",
+    "source_ip": "10.0.2.28",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0216",
+    "timestamp": "2026-12-08T23:27:46",
+    "type": "login_success",
+    "asset_id": "AST-104",
+    "user_id": "USR-016",
+    "source_ip": "10.0.4.45",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0217",
+    "timestamp": "2026-12-09T03:37:43",
+    "type": "config_change",
+    "asset_id": "AST-087",
+    "user_id": "USR-087",
+    "source_ip": "10.0.1.47",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0218",
+    "timestamp": "2026-12-09T06:29:11",
+    "type": "login_failed",
+    "asset_id": "AST-195",
+    "user_id": "USR-055",
+    "source_ip": "10.0.2.75",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0219",
+    "timestamp": "2026-12-09T11:26:33",
+    "type": "ids_alert",
+    "asset_id": "AST-147",
+    "user_id": null,
+    "source_ip": "10.0.2.59",
+    "details": {
+      "signature": "Lateral movement",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0220",
+    "timestamp": "2026-12-09T12:19:30",
+    "type": "ids_alert",
+    "asset_id": "AST-123",
+    "user_id": null,
+    "source_ip": "10.0.4.72",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0221",
+    "timestamp": "2026-12-09T14:18:58",
+    "type": "login_failed",
+    "asset_id": "AST-189",
+    "user_id": "USR-018",
+    "source_ip": "10.0.3.46",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0222",
+    "timestamp": "2026-12-09T16:13:54",
+    "type": "login_success",
+    "asset_id": "AST-197",
+    "user_id": "USR-085",
+    "source_ip": "10.0.4.60",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0223",
+    "timestamp": "2026-12-09T16:34:25",
+    "type": "file_access",
+    "asset_id": "AST-008",
+    "user_id": "USR-038",
+    "source_ip": "10.0.4.41",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0224",
+    "timestamp": "2026-12-09T16:47:12",
+    "type": "file_access",
+    "asset_id": "AST-139",
+    "user_id": "USR-076",
+    "source_ip": "10.0.3.64",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0225",
+    "timestamp": "2026-12-09T17:00:29",
+    "type": "login_failed",
+    "asset_id": "AST-175",
+    "user_id": "USR-019",
+    "source_ip": "10.0.2.11",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0226",
+    "timestamp": "2026-12-09T18:06:48",
+    "type": "login_success",
+    "asset_id": "AST-035",
+    "user_id": "USR-004",
+    "source_ip": "10.0.2.15",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0227",
+    "timestamp": "2026-12-09T19:00:12",
+    "type": "file_access",
+    "asset_id": "AST-043",
+    "user_id": "USR-055",
+    "source_ip": "10.0.4.85",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0228",
+    "timestamp": "2026-12-09T20:23:26",
+    "type": "login_success",
+    "asset_id": "AST-058",
+    "user_id": "USR-063",
+    "source_ip": "10.0.3.15",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0229",
+    "timestamp": "2026-12-09T20:41:28",
+    "type": "login_success",
+    "asset_id": "AST-196",
+    "user_id": "USR-056",
+    "source_ip": "10.0.4.57",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0230",
+    "timestamp": "2026-12-09T21:33:35",
+    "type": "login_success",
+    "asset_id": "AST-044",
+    "user_id": "USR-011",
+    "source_ip": "10.0.4.56",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0231",
+    "timestamp": "2026-12-09T21:51:06",
+    "type": "login_success",
+    "asset_id": "AST-187",
+    "user_id": "USR-023",
+    "source_ip": "10.0.4.49",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0232",
+    "timestamp": "2026-12-09T22:44:53",
+    "type": "login_success",
+    "asset_id": "AST-037",
+    "user_id": "USR-009",
+    "source_ip": "10.0.1.48",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0233",
+    "timestamp": "2026-12-09T22:53:01",
+    "type": "file_access",
+    "asset_id": "AST-195",
+    "user_id": "USR-025",
+    "source_ip": "10.0.4.90",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0234",
+    "timestamp": "2026-12-09T23:17:38",
+    "type": "file_access",
+    "asset_id": "AST-058",
+    "user_id": "USR-007",
+    "source_ip": "10.0.4.50",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0235",
+    "timestamp": "2026-12-10T01:31:08",
+    "type": "login_failed",
+    "asset_id": "AST-163",
+    "user_id": "USR-026",
+    "source_ip": "10.0.1.56",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0236",
+    "timestamp": "2026-12-10T03:44:58",
+    "type": "ids_alert",
+    "asset_id": "AST-126",
+    "user_id": null,
+    "source_ip": "10.0.3.79",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0237",
+    "timestamp": "2026-12-10T04:07:27",
+    "type": "privilege_escalation",
+    "asset_id": "AST-172",
+    "user_id": "USR-031",
+    "source_ip": "10.0.4.49",
+    "details": {
+      "from_level": 3,
+      "to_level": 5
+    }
+  },
+  {
+    "event_id": "EVT-0238",
+    "timestamp": "2026-12-10T04:44:58",
+    "type": "login_success",
+    "asset_id": "AST-017",
+    "user_id": "USR-017",
+    "source_ip": "10.0.2.76",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0239",
+    "timestamp": "2026-12-10T04:53:51",
+    "type": "login_success",
+    "asset_id": "AST-177",
+    "user_id": "USR-016",
+    "source_ip": "10.0.4.90",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0240",
+    "timestamp": "2026-12-10T05:38:03",
+    "type": "ids_alert",
+    "asset_id": "AST-117",
+    "user_id": null,
+    "source_ip": "10.0.1.52",
+    "details": {
+      "signature": "SQL injection",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0241",
+    "timestamp": "2026-12-10T07:01:21",
+    "type": "file_access",
+    "asset_id": "AST-167",
+    "user_id": "USR-049",
+    "source_ip": "10.0.4.57",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0242",
+    "timestamp": "2026-12-10T07:31:01",
+    "type": "config_change",
+    "asset_id": "AST-114",
+    "user_id": "USR-095",
+    "source_ip": "10.0.1.31",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0243",
+    "timestamp": "2026-12-10T07:58:54",
+    "type": "file_access",
+    "asset_id": "AST-130",
+    "user_id": "USR-037",
+    "source_ip": "10.0.3.49",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0244",
+    "timestamp": "2026-12-10T08:14:01",
+    "type": "config_change",
+    "asset_id": "AST-102",
+    "user_id": "USR-090",
+    "source_ip": "10.0.2.72",
+    "details": {
+      "change": "firewall_rule"
+    }
+  },
+  {
+    "event_id": "EVT-0245",
+    "timestamp": "2026-12-10T09:20:51",
+    "type": "ids_alert",
+    "asset_id": "AST-188",
+    "user_id": null,
+    "source_ip": "10.0.4.61",
+    "details": {
+      "signature": "Lateral movement",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0246",
+    "timestamp": "2026-12-10T09:27:59",
+    "type": "login_success",
+    "asset_id": "AST-095",
+    "user_id": "USR-074",
+    "source_ip": "10.0.2.25",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0247",
+    "timestamp": "2026-12-10T13:16:22",
+    "type": "login_success",
+    "asset_id": "AST-179",
+    "user_id": "USR-062",
+    "source_ip": "10.0.2.37",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0248",
+    "timestamp": "2026-12-10T16:36:24",
+    "type": "login_success",
+    "asset_id": "AST-195",
+    "user_id": "USR-016",
+    "source_ip": "10.0.4.41",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0249",
+    "timestamp": "2026-12-10T19:25:49",
+    "type": "login_success",
+    "asset_id": "AST-107",
+    "user_id": "USR-091",
+    "source_ip": "10.0.4.67",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0250",
+    "timestamp": "2026-12-10T21:53:18",
+    "type": "privilege_escalation",
+    "asset_id": "AST-144",
+    "user_id": "USR-007",
+    "source_ip": "10.0.4.22",
+    "details": {
+      "from_level": 3,
+      "to_level": 5
+    }
+  },
+  {
+    "event_id": "EVT-0251",
+    "timestamp": "2026-12-11T01:41:31",
+    "type": "login_success",
+    "asset_id": "AST-096",
+    "user_id": "USR-039",
+    "source_ip": "10.0.1.28",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0252",
+    "timestamp": "2026-12-11T01:59:22",
+    "type": "login_success",
+    "asset_id": "AST-078",
+    "user_id": "USR-075",
+    "source_ip": "10.0.4.38",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0253",
+    "timestamp": "2026-12-11T05:16:54",
+    "type": "file_access",
+    "asset_id": "AST-016",
+    "user_id": "USR-017",
+    "source_ip": "10.0.4.75",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0254",
+    "timestamp": "2026-12-11T06:14:10",
+    "type": "login_success",
+    "asset_id": "AST-114",
+    "user_id": "USR-008",
+    "source_ip": "10.0.4.18",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0255",
+    "timestamp": "2026-12-11T07:19:18",
+    "type": "file_access",
+    "asset_id": "AST-040",
+    "user_id": "USR-034",
+    "source_ip": "10.0.4.25",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0256",
+    "timestamp": "2026-12-11T07:33:45",
+    "type": "login_success",
+    "asset_id": "AST-200",
+    "user_id": "USR-052",
+    "source_ip": "10.0.2.25",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0257",
+    "timestamp": "2026-12-11T07:46:37",
+    "type": "login_success",
+    "asset_id": "AST-119",
+    "user_id": "USR-080",
+    "source_ip": "10.0.2.10",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0258",
+    "timestamp": "2026-12-11T11:01:51",
+    "type": "login_success",
+    "asset_id": "AST-155",
+    "user_id": "USR-048",
+    "source_ip": "10.0.3.27",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0259",
+    "timestamp": "2026-12-11T14:12:16",
+    "type": "file_access",
+    "asset_id": "AST-154",
+    "user_id": "USR-041",
+    "source_ip": "10.0.4.40",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0260",
+    "timestamp": "2026-12-11T15:39:16",
+    "type": "login_success",
+    "asset_id": "AST-168",
+    "user_id": "USR-015",
+    "source_ip": "10.0.3.68",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0261",
+    "timestamp": "2026-12-11T16:49:12",
+    "type": "login_success",
+    "asset_id": "AST-188",
+    "user_id": "USR-043",
+    "source_ip": "10.0.2.79",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0262",
+    "timestamp": "2026-12-11T19:18:57",
+    "type": "file_access",
+    "asset_id": "AST-051",
+    "user_id": "USR-022",
+    "source_ip": "10.0.1.90",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0263",
+    "timestamp": "2026-12-11T21:17:24",
+    "type": "login_failed",
+    "asset_id": "AST-100",
+    "user_id": "USR-055",
+    "source_ip": "10.0.2.76",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0264",
+    "timestamp": "2026-12-11T21:36:45",
+    "type": "login_failed",
+    "asset_id": "AST-119",
+    "user_id": "USR-023",
+    "source_ip": "10.0.4.73",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0265",
+    "timestamp": "2026-12-11T22:33:32",
+    "type": "file_access",
+    "asset_id": "AST-183",
+    "user_id": "USR-017",
+    "source_ip": "10.0.4.26",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0266",
+    "timestamp": "2026-12-12T00:47:09",
+    "type": "login_success",
+    "asset_id": "AST-015",
+    "user_id": "USR-019",
+    "source_ip": "10.0.2.55",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0267",
+    "timestamp": "2026-12-12T07:07:32",
+    "type": "ids_alert",
+    "asset_id": "AST-082",
+    "user_id": null,
+    "source_ip": "10.0.3.67",
+    "details": {
+      "signature": "Malware beacon",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0268",
+    "timestamp": "2026-12-12T07:08:40",
+    "type": "login_failed",
+    "asset_id": "AST-080",
+    "user_id": "USR-067",
+    "source_ip": "10.0.2.12",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0269",
+    "timestamp": "2026-12-12T07:18:29",
+    "type": "privilege_escalation",
+    "asset_id": "AST-105",
+    "user_id": "USR-009",
+    "source_ip": "10.0.1.56",
+    "details": {
+      "from_level": 2,
+      "to_level": 5
+    }
+  },
+  {
+    "event_id": "EVT-0270",
+    "timestamp": "2026-12-12T09:58:08",
+    "type": "file_access",
+    "asset_id": "AST-179",
+    "user_id": "USR-055",
+    "source_ip": "10.0.1.84",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0271",
+    "timestamp": "2026-12-12T10:03:18",
+    "type": "login_failed",
+    "asset_id": "AST-092",
+    "user_id": "USR-053",
+    "source_ip": "10.0.2.41",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0272",
+    "timestamp": "2026-12-12T13:50:44",
+    "type": "config_change",
+    "asset_id": "AST-149",
+    "user_id": "USR-045",
+    "source_ip": "10.0.2.74",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0273",
+    "timestamp": "2026-12-12T14:31:40",
+    "type": "file_access",
+    "asset_id": "AST-122",
+    "user_id": "USR-087",
+    "source_ip": "10.0.1.72",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0274",
+    "timestamp": "2026-12-12T17:29:44",
+    "type": "login_success",
+    "asset_id": "AST-013",
+    "user_id": "USR-003",
+    "source_ip": "10.0.3.30",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0275",
+    "timestamp": "2026-12-12T21:58:56",
+    "type": "config_change",
+    "asset_id": "AST-102",
+    "user_id": "USR-096",
+    "source_ip": "10.0.4.49",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0276",
+    "timestamp": "2026-12-12T23:19:24",
+    "type": "privilege_escalation",
+    "asset_id": "AST-130",
+    "user_id": "USR-009",
+    "source_ip": "10.0.3.68",
+    "details": {
+      "from_level": 3,
+      "to_level": 4
+    }
+  },
+  {
+    "event_id": "EVT-0277",
+    "timestamp": "2026-12-12T23:48:00",
+    "type": "file_access",
+    "asset_id": "AST-042",
+    "user_id": "USR-018",
+    "source_ip": "10.0.1.55",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0278",
+    "timestamp": "2026-12-13T00:27:13",
+    "type": "config_change",
+    "asset_id": "AST-193",
+    "user_id": "USR-032",
+    "source_ip": "10.0.4.75",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0279",
+    "timestamp": "2026-12-13T01:03:48",
+    "type": "privilege_escalation",
+    "asset_id": "AST-047",
+    "user_id": "USR-057",
+    "source_ip": "10.0.3.45",
+    "details": {
+      "from_level": 2,
+      "to_level": 4
+    }
+  },
+  {
+    "event_id": "EVT-0280",
+    "timestamp": "2026-12-13T02:12:16",
+    "type": "file_access",
+    "asset_id": "AST-033",
+    "user_id": "USR-020",
+    "source_ip": "10.0.1.40",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0281",
+    "timestamp": "2026-12-13T03:49:19",
+    "type": "config_change",
+    "asset_id": "AST-130",
+    "user_id": "USR-039",
+    "source_ip": "10.0.2.64",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0282",
+    "timestamp": "2026-12-13T04:57:35",
+    "type": "login_success",
+    "asset_id": "AST-167",
+    "user_id": "USR-002",
+    "source_ip": "10.0.1.28",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0283",
+    "timestamp": "2026-12-13T08:20:04",
+    "type": "ids_alert",
+    "asset_id": "AST-057",
+    "user_id": null,
+    "source_ip": "10.0.4.50",
+    "details": {
+      "signature": "Port scan",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0284",
+    "timestamp": "2026-12-13T10:16:18",
+    "type": "login_success",
+    "asset_id": "AST-154",
+    "user_id": "USR-100",
+    "source_ip": "10.0.3.65",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0285",
+    "timestamp": "2026-12-13T10:39:25",
+    "type": "login_success",
+    "asset_id": "AST-041",
+    "user_id": "USR-073",
+    "source_ip": "10.0.2.59",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0286",
+    "timestamp": "2026-12-13T12:14:53",
+    "type": "login_failed",
+    "asset_id": "AST-005",
+    "user_id": "USR-001",
+    "source_ip": "10.0.1.31",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0287",
+    "timestamp": "2026-12-13T12:24:15",
+    "type": "login_success",
+    "asset_id": "AST-083",
+    "user_id": "USR-034",
+    "source_ip": "10.0.1.35",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0288",
+    "timestamp": "2026-12-13T15:57:31",
+    "type": "file_access",
+    "asset_id": "AST-116",
+    "user_id": "USR-031",
+    "source_ip": "10.0.3.64",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0289",
+    "timestamp": "2026-12-13T16:55:12",
+    "type": "config_change",
+    "asset_id": "AST-161",
+    "user_id": "USR-093",
+    "source_ip": "10.0.1.25",
+    "details": {
+      "change": "firewall_rule"
+    }
+  },
+  {
+    "event_id": "EVT-0290",
+    "timestamp": "2026-12-13T20:30:43",
+    "type": "privilege_escalation",
+    "asset_id": "AST-192",
+    "user_id": "USR-060",
+    "source_ip": "10.0.4.34",
+    "details": {
+      "from_level": 2,
+      "to_level": 4
+    }
+  },
+  {
+    "event_id": "EVT-0291",
+    "timestamp": "2026-12-13T20:54:29",
+    "type": "login_success",
+    "asset_id": "AST-185",
+    "user_id": "USR-024",
+    "source_ip": "10.0.1.22",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0292",
+    "timestamp": "2026-12-13T21:30:14",
+    "type": "login_failed",
+    "asset_id": "AST-098",
+    "user_id": "USR-039",
+    "source_ip": "10.0.2.81",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0293",
+    "timestamp": "2026-12-13T21:44:16",
+    "type": "login_success",
+    "asset_id": "AST-095",
+    "user_id": "USR-024",
+    "source_ip": "10.0.2.12",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0294",
+    "timestamp": "2026-12-13T22:14:17",
+    "type": "privilege_escalation",
+    "asset_id": "AST-090",
+    "user_id": "USR-097",
+    "source_ip": "10.0.1.77",
+    "details": {
+      "from_level": 3,
+      "to_level": 5
+    }
+  },
+  {
+    "event_id": "EVT-0295",
+    "timestamp": "2026-12-13T23:19:48",
+    "type": "login_success",
+    "asset_id": "AST-011",
+    "user_id": "USR-018",
+    "source_ip": "10.0.3.14",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0296",
+    "timestamp": "2026-12-14T00:36:17",
+    "type": "login_success",
+    "asset_id": "AST-167",
+    "user_id": "USR-021",
+    "source_ip": "10.0.1.42",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0297",
+    "timestamp": "2026-12-14T04:14:43",
+    "type": "login_failed",
+    "asset_id": "AST-180",
+    "user_id": "USR-003",
+    "source_ip": "10.0.4.18",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0298",
+    "timestamp": "2026-12-14T05:06:55",
+    "type": "login_success",
+    "asset_id": "AST-089",
+    "user_id": "USR-052",
+    "source_ip": "10.0.1.70",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0299",
+    "timestamp": "2026-12-14T06:00:44",
+    "type": "login_failed",
+    "asset_id": "AST-007",
+    "user_id": "USR-023",
+    "source_ip": "10.0.3.29",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0300",
+    "timestamp": "2026-12-14T06:19:10",
+    "type": "login_success",
+    "asset_id": "AST-183",
+    "user_id": "USR-039",
+    "source_ip": "10.0.2.63",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0301",
+    "timestamp": "2026-12-14T06:30:03",
+    "type": "login_success",
+    "asset_id": "AST-044",
+    "user_id": "USR-007",
+    "source_ip": "10.0.4.86",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0302",
+    "timestamp": "2026-12-14T10:14:16",
+    "type": "login_success",
+    "asset_id": "AST-198",
+    "user_id": "USR-022",
+    "source_ip": "10.0.4.14",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0303",
+    "timestamp": "2026-12-14T13:28:09",
+    "type": "login_success",
+    "asset_id": "AST-047",
+    "user_id": "USR-087",
+    "source_ip": "10.0.3.89",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0304",
+    "timestamp": "2026-12-14T14:34:19",
+    "type": "login_success",
+    "asset_id": "AST-006",
+    "user_id": "USR-044",
+    "source_ip": "10.0.4.13",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0305",
+    "timestamp": "2026-12-14T14:43:47",
+    "type": "login_success",
+    "asset_id": "AST-156",
+    "user_id": "USR-013",
+    "source_ip": "10.0.3.72",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0306",
+    "timestamp": "2026-12-14T15:15:45",
+    "type": "file_access",
+    "asset_id": "AST-102",
+    "user_id": "USR-099",
+    "source_ip": "10.0.4.52",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0307",
+    "timestamp": "2026-12-14T16:59:30",
+    "type": "login_failed",
+    "asset_id": "AST-090",
+    "user_id": "USR-092",
+    "source_ip": "10.0.3.16",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0308",
+    "timestamp": "2026-12-14T17:15:32",
+    "type": "login_success",
+    "asset_id": "AST-071",
+    "user_id": "USR-057",
+    "source_ip": "10.0.1.72",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0309",
+    "timestamp": "2026-12-14T19:23:11",
+    "type": "login_success",
+    "asset_id": "AST-023",
+    "user_id": "USR-040",
+    "source_ip": "10.0.1.20",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0310",
+    "timestamp": "2026-12-14T20:16:55",
+    "type": "login_failed",
+    "asset_id": "AST-077",
+    "user_id": "USR-061",
+    "source_ip": "10.0.4.11",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0311",
+    "timestamp": "2026-12-14T20:31:04",
+    "type": "login_failed",
+    "asset_id": "AST-144",
+    "user_id": "USR-007",
+    "source_ip": "10.0.2.35",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0312",
+    "timestamp": "2026-12-14T22:05:55",
+    "type": "file_access",
+    "asset_id": "AST-171",
+    "user_id": "USR-080",
+    "source_ip": "10.0.2.60",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0313",
+    "timestamp": "2026-12-14T22:53:22",
+    "type": "login_success",
+    "asset_id": "AST-116",
+    "user_id": "USR-060",
+    "source_ip": "10.0.3.73",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0314",
+    "timestamp": "2026-12-15T00:06:39",
+    "type": "login_success",
+    "asset_id": "AST-114",
+    "user_id": "USR-095",
+    "source_ip": "10.0.3.30",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0315",
+    "timestamp": "2026-12-15T00:40:08",
+    "type": "login_success",
+    "asset_id": "AST-159",
+    "user_id": "USR-094",
+    "source_ip": "10.0.4.33",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0316",
+    "timestamp": "2026-12-15T01:31:37",
+    "type": "ids_alert",
+    "asset_id": "AST-066",
+    "user_id": null,
+    "source_ip": "10.0.4.33",
+    "details": {
+      "signature": "Port scan",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0317",
+    "timestamp": "2026-12-15T02:23:49",
+    "type": "login_failed",
+    "asset_id": "AST-121",
+    "user_id": "USR-057",
+    "source_ip": "10.0.4.29",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0318",
+    "timestamp": "2026-12-15T03:02:52",
+    "type": "login_failed",
+    "asset_id": "AST-091",
+    "user_id": "USR-070",
+    "source_ip": "10.0.3.24",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0319",
+    "timestamp": "2026-12-15T03:06:47",
+    "type": "login_success",
+    "asset_id": "AST-199",
+    "user_id": "USR-090",
+    "source_ip": "10.0.4.46",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0320",
+    "timestamp": "2026-12-15T06:47:38",
+    "type": "ids_alert",
+    "asset_id": "AST-167",
+    "user_id": null,
+    "source_ip": "10.0.2.21",
+    "details": {
+      "signature": "Malware beacon",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0321",
+    "timestamp": "2026-12-15T07:15:29",
+    "type": "file_access",
+    "asset_id": "AST-023",
+    "user_id": "USR-001",
+    "source_ip": "10.0.3.63",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0322",
+    "timestamp": "2026-12-15T07:28:43",
+    "type": "config_change",
+    "asset_id": "AST-090",
+    "user_id": "USR-060",
+    "source_ip": "10.0.4.10",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0323",
+    "timestamp": "2026-12-15T08:20:27",
+    "type": "login_success",
+    "asset_id": "AST-095",
+    "user_id": "USR-025",
+    "source_ip": "10.0.2.12",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0324",
+    "timestamp": "2026-12-15T11:04:54",
+    "type": "login_success",
+    "asset_id": "AST-181",
+    "user_id": "USR-075",
+    "source_ip": "10.0.3.61",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0325",
+    "timestamp": "2026-12-15T11:35:28",
+    "type": "file_access",
+    "asset_id": "AST-050",
+    "user_id": "USR-091",
+    "source_ip": "10.0.1.79",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0326",
+    "timestamp": "2026-12-15T12:42:38",
+    "type": "login_failed",
+    "asset_id": "AST-125",
+    "user_id": "USR-092",
+    "source_ip": "10.0.1.37",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0327",
+    "timestamp": "2026-12-15T13:22:03",
+    "type": "file_access",
+    "asset_id": "AST-128",
+    "user_id": "USR-088",
+    "source_ip": "10.0.3.28",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0328",
+    "timestamp": "2026-12-15T16:27:02",
+    "type": "file_access",
+    "asset_id": "AST-121",
+    "user_id": "USR-045",
+    "source_ip": "10.0.2.85",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0329",
+    "timestamp": "2026-12-15T16:30:43",
+    "type": "login_success",
+    "asset_id": "AST-007",
+    "user_id": "USR-023",
+    "source_ip": "10.0.3.19",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0330",
+    "timestamp": "2026-12-15T17:23:29",
+    "type": "login_success",
+    "asset_id": "AST-182",
+    "user_id": "USR-099",
+    "source_ip": "10.0.4.42",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0331",
+    "timestamp": "2026-12-15T19:57:43",
+    "type": "login_success",
+    "asset_id": "AST-002",
+    "user_id": "USR-079",
+    "source_ip": "10.0.3.55",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0332",
+    "timestamp": "2026-12-15T20:20:30",
+    "type": "login_success",
+    "asset_id": "AST-189",
+    "user_id": "USR-001",
+    "source_ip": "10.0.2.84",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0333",
+    "timestamp": "2026-12-15T23:08:13",
+    "type": "file_access",
+    "asset_id": "AST-032",
+    "user_id": "USR-026",
+    "source_ip": "10.0.1.41",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0334",
+    "timestamp": "2026-12-15T23:52:57",
+    "type": "login_failed",
+    "asset_id": "AST-166",
+    "user_id": "USR-045",
+    "source_ip": "10.0.1.30",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0335",
+    "timestamp": "2026-12-16T00:22:53",
+    "type": "file_access",
+    "asset_id": "AST-130",
+    "user_id": "USR-082",
+    "source_ip": "10.0.4.29",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0336",
+    "timestamp": "2026-12-16T02:02:35",
+    "type": "login_success",
+    "asset_id": "AST-175",
+    "user_id": "USR-067",
+    "source_ip": "10.0.3.76",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0337",
+    "timestamp": "2026-12-16T04:41:51",
+    "type": "login_failed",
+    "asset_id": "AST-106",
+    "user_id": "USR-013",
+    "source_ip": "10.0.3.55",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0338",
+    "timestamp": "2026-12-16T04:58:34",
+    "type": "file_access",
+    "asset_id": "AST-126",
+    "user_id": "USR-059",
+    "source_ip": "10.0.1.21",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0339",
+    "timestamp": "2026-12-16T07:23:31",
+    "type": "ids_alert",
+    "asset_id": "AST-090",
+    "user_id": null,
+    "source_ip": "10.0.4.23",
+    "details": {
+      "signature": "SQL injection",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0340",
+    "timestamp": "2026-12-16T07:56:54",
+    "type": "login_success",
+    "asset_id": "AST-084",
+    "user_id": "USR-005",
+    "source_ip": "10.0.4.82",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0341",
+    "timestamp": "2026-12-16T10:37:09",
+    "type": "login_success",
+    "asset_id": "AST-144",
+    "user_id": "USR-078",
+    "source_ip": "10.0.3.27",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0342",
+    "timestamp": "2026-12-16T12:12:47",
+    "type": "file_access",
+    "asset_id": "AST-022",
+    "user_id": "USR-042",
+    "source_ip": "10.0.4.46",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0343",
+    "timestamp": "2026-12-16T12:18:53",
+    "type": "file_access",
+    "asset_id": "AST-117",
+    "user_id": "USR-087",
+    "source_ip": "10.0.2.36",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0344",
+    "timestamp": "2026-12-16T12:21:14",
+    "type": "file_access",
+    "asset_id": "AST-161",
+    "user_id": "USR-088",
+    "source_ip": "10.0.3.75",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0345",
+    "timestamp": "2026-12-16T14:10:24",
+    "type": "login_failed",
+    "asset_id": "AST-184",
+    "user_id": "USR-015",
+    "source_ip": "10.0.1.38",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0346",
+    "timestamp": "2026-12-16T15:45:12",
+    "type": "privilege_escalation",
+    "asset_id": "AST-048",
+    "user_id": "USR-074",
+    "source_ip": "10.0.4.44",
+    "details": {
+      "from_level": 3,
+      "to_level": 5
+    }
+  },
+  {
+    "event_id": "EVT-0347",
+    "timestamp": "2026-12-16T18:47:57",
+    "type": "login_success",
+    "asset_id": "AST-036",
+    "user_id": "USR-048",
+    "source_ip": "10.0.2.29",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0348",
+    "timestamp": "2026-12-16T20:40:40",
+    "type": "login_success",
+    "asset_id": "AST-034",
+    "user_id": "USR-003",
+    "source_ip": "10.0.3.56",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0349",
+    "timestamp": "2026-12-16T20:53:59",
+    "type": "login_success",
+    "asset_id": "AST-086",
+    "user_id": "USR-031",
+    "source_ip": "10.0.1.10",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0350",
+    "timestamp": "2026-12-16T21:23:20",
+    "type": "file_access",
+    "asset_id": "AST-038",
+    "user_id": "USR-047",
+    "source_ip": "10.0.3.12",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0351",
+    "timestamp": "2026-12-16T23:15:19",
+    "type": "privilege_escalation",
+    "asset_id": "AST-112",
+    "user_id": "USR-009",
+    "source_ip": "10.0.1.31",
+    "details": {
+      "from_level": 3,
+      "to_level": 5
+    }
+  },
+  {
+    "event_id": "EVT-0352",
+    "timestamp": "2026-12-16T23:33:01",
+    "type": "login_success",
+    "asset_id": "AST-146",
+    "user_id": "USR-068",
+    "source_ip": "10.0.2.54",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0353",
+    "timestamp": "2026-12-17T02:31:06",
+    "type": "file_access",
+    "asset_id": "AST-151",
+    "user_id": "USR-031",
+    "source_ip": "10.0.4.24",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0354",
+    "timestamp": "2026-12-17T03:07:32",
+    "type": "login_success",
+    "asset_id": "AST-054",
+    "user_id": "USR-039",
+    "source_ip": "10.0.3.18",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0355",
+    "timestamp": "2026-12-17T04:22:57",
+    "type": "file_access",
+    "asset_id": "AST-080",
+    "user_id": "USR-060",
+    "source_ip": "10.0.4.64",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0356",
+    "timestamp": "2026-12-17T05:31:09",
+    "type": "login_failed",
+    "asset_id": "AST-101",
+    "user_id": "USR-034",
+    "source_ip": "10.0.4.88",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0357",
+    "timestamp": "2026-12-17T06:03:53",
+    "type": "config_change",
+    "asset_id": "AST-010",
+    "user_id": "USR-036",
+    "source_ip": "10.0.2.10",
+    "details": {
+      "change": "firewall_rule"
+    }
+  },
+  {
+    "event_id": "EVT-0358",
+    "timestamp": "2026-12-17T12:58:01",
+    "type": "config_change",
+    "asset_id": "AST-109",
+    "user_id": "USR-087",
+    "source_ip": "10.0.4.73",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0359",
+    "timestamp": "2026-12-17T13:35:47",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-068",
+    "source_ip": "10.0.4.25",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0360",
+    "timestamp": "2026-12-17T13:39:40",
+    "type": "login_success",
+    "asset_id": "AST-003",
+    "user_id": "USR-088",
+    "source_ip": "10.0.2.28",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0361",
+    "timestamp": "2026-12-17T16:11:40",
+    "type": "config_change",
+    "asset_id": "AST-173",
+    "user_id": "USR-098",
+    "source_ip": "10.0.2.19",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0362",
+    "timestamp": "2026-12-17T16:17:05",
+    "type": "config_change",
+    "asset_id": "AST-109",
+    "user_id": "USR-028",
+    "source_ip": "10.0.4.24",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0363",
+    "timestamp": "2026-12-17T18:40:56",
+    "type": "login_success",
+    "asset_id": "AST-077",
+    "user_id": "USR-006",
+    "source_ip": "10.0.4.27",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0364",
+    "timestamp": "2026-12-17T19:09:40",
+    "type": "config_change",
+    "asset_id": "AST-032",
+    "user_id": "USR-023",
+    "source_ip": "10.0.4.22",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0365",
+    "timestamp": "2026-12-17T19:23:46",
+    "type": "ids_alert",
+    "asset_id": "AST-195",
+    "user_id": null,
+    "source_ip": "10.0.4.31",
+    "details": {
+      "signature": "Malware beacon",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0366",
+    "timestamp": "2026-12-17T20:54:21",
+    "type": "file_access",
+    "asset_id": "AST-067",
+    "user_id": "USR-081",
+    "source_ip": "10.0.1.16",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0367",
+    "timestamp": "2026-12-17T22:39:49",
+    "type": "login_failed",
+    "asset_id": "AST-095",
+    "user_id": "USR-087",
+    "source_ip": "10.0.4.43",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0368",
+    "timestamp": "2026-12-17T23:07:12",
+    "type": "login_success",
+    "asset_id": "AST-076",
+    "user_id": "USR-014",
+    "source_ip": "10.0.2.10",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0369",
+    "timestamp": "2026-12-18T00:30:05",
+    "type": "login_failed",
+    "asset_id": "AST-065",
+    "user_id": "USR-080",
+    "source_ip": "10.0.2.12",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0370",
+    "timestamp": "2026-12-18T01:56:37",
+    "type": "ids_alert",
+    "asset_id": "AST-067",
+    "user_id": null,
+    "source_ip": "10.0.3.69",
+    "details": {
+      "signature": "Port scan",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0371",
+    "timestamp": "2026-12-18T03:54:10",
+    "type": "file_access",
+    "asset_id": "AST-076",
+    "user_id": "USR-065",
+    "source_ip": "10.0.1.45",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0372",
+    "timestamp": "2026-12-18T04:46:54",
+    "type": "ids_alert",
+    "asset_id": "AST-150",
+    "user_id": null,
+    "source_ip": "10.0.2.63",
+    "details": {
+      "signature": "SQL injection",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0373",
+    "timestamp": "2026-12-18T05:22:19",
+    "type": "file_access",
+    "asset_id": "AST-122",
+    "user_id": "USR-030",
+    "source_ip": "10.0.4.69",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0374",
+    "timestamp": "2026-12-18T07:19:23",
+    "type": "file_access",
+    "asset_id": "AST-115",
+    "user_id": "USR-049",
+    "source_ip": "10.0.2.74",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0375",
+    "timestamp": "2026-12-18T10:47:11",
+    "type": "login_failed",
+    "asset_id": "AST-146",
+    "user_id": "USR-007",
+    "source_ip": "10.0.1.75",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0376",
+    "timestamp": "2026-12-18T11:05:09",
+    "type": "config_change",
+    "asset_id": "AST-096",
+    "user_id": "USR-033",
+    "source_ip": "10.0.2.20",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0377",
+    "timestamp": "2026-12-18T13:35:42",
+    "type": "file_access",
+    "asset_id": "AST-195",
+    "user_id": "USR-026",
+    "source_ip": "10.0.1.26",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0378",
+    "timestamp": "2026-12-18T14:07:24",
+    "type": "file_access",
+    "asset_id": "AST-037",
+    "user_id": "USR-048",
+    "source_ip": "10.0.2.78",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0379",
+    "timestamp": "2026-12-18T15:17:34",
+    "type": "login_success",
+    "asset_id": "AST-093",
+    "user_id": "USR-005",
+    "source_ip": "10.0.3.35",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0380",
+    "timestamp": "2026-12-18T15:25:07",
+    "type": "login_failed",
+    "asset_id": "AST-178",
+    "user_id": "USR-019",
+    "source_ip": "10.0.1.90",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0381",
+    "timestamp": "2026-12-18T16:36:23",
+    "type": "file_access",
+    "asset_id": "AST-176",
+    "user_id": "USR-016",
+    "source_ip": "10.0.4.59",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0382",
+    "timestamp": "2026-12-18T17:44:16",
+    "type": "login_failed",
+    "asset_id": "AST-063",
+    "user_id": "USR-008",
+    "source_ip": "10.0.1.12",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0383",
+    "timestamp": "2026-12-18T17:48:41",
+    "type": "login_success",
+    "asset_id": "AST-110",
+    "user_id": "USR-024",
+    "source_ip": "10.0.1.66",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0384",
+    "timestamp": "2026-12-18T17:52:07",
+    "type": "login_success",
+    "asset_id": "AST-147",
+    "user_id": "USR-037",
+    "source_ip": "10.0.1.16",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0385",
+    "timestamp": "2026-12-18T21:26:49",
+    "type": "login_failed",
+    "asset_id": "AST-192",
+    "user_id": "USR-021",
+    "source_ip": "10.0.1.87",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0386",
+    "timestamp": "2026-12-18T22:49:43",
+    "type": "privilege_escalation",
+    "asset_id": "AST-114",
+    "user_id": "USR-029",
+    "source_ip": "10.0.3.64",
+    "details": {
+      "from_level": 1,
+      "to_level": 4
+    }
+  },
+  {
+    "event_id": "EVT-0387",
+    "timestamp": "2026-12-18T23:14:02",
+    "type": "login_success",
+    "asset_id": "AST-029",
+    "user_id": "USR-017",
+    "source_ip": "10.0.4.18",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0388",
+    "timestamp": "2026-12-18T23:25:45",
+    "type": "login_failed",
+    "asset_id": "AST-029",
+    "user_id": "USR-041",
+    "source_ip": "10.0.4.41",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0389",
+    "timestamp": "2026-12-19T00:59:44",
+    "type": "file_access",
+    "asset_id": "AST-078",
+    "user_id": "USR-087",
+    "source_ip": "10.0.2.67",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0390",
+    "timestamp": "2026-12-19T01:15:18",
+    "type": "login_success",
+    "asset_id": "AST-005",
+    "user_id": "USR-047",
+    "source_ip": "10.0.2.24",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0391",
+    "timestamp": "2026-12-19T02:05:56",
+    "type": "config_change",
+    "asset_id": "AST-099",
+    "user_id": "USR-054",
+    "source_ip": "10.0.4.78",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0392",
+    "timestamp": "2026-12-19T05:20:30",
+    "type": "login_success",
+    "asset_id": "AST-005",
+    "user_id": "USR-035",
+    "source_ip": "10.0.1.41",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0393",
+    "timestamp": "2026-12-19T05:39:33",
+    "type": "login_failed",
+    "asset_id": "AST-096",
+    "user_id": "USR-023",
+    "source_ip": "10.0.2.79",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0394",
+    "timestamp": "2026-12-19T05:40:59",
+    "type": "privilege_escalation",
+    "asset_id": "AST-161",
+    "user_id": "USR-086",
+    "source_ip": "10.0.2.54",
+    "details": {
+      "from_level": 2,
+      "to_level": 5
+    }
+  },
+  {
+    "event_id": "EVT-0395",
+    "timestamp": "2026-12-19T06:49:14",
+    "type": "login_failed",
+    "asset_id": "AST-084",
+    "user_id": "USR-042",
+    "source_ip": "10.0.2.89",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0396",
+    "timestamp": "2026-12-19T07:56:09",
+    "type": "config_change",
+    "asset_id": "AST-196",
+    "user_id": "USR-020",
+    "source_ip": "10.0.4.16",
+    "details": {
+      "change": "firewall_rule"
+    }
+  },
+  {
+    "event_id": "EVT-0397",
+    "timestamp": "2026-12-19T08:03:40",
+    "type": "login_failed",
+    "asset_id": "AST-081",
+    "user_id": "USR-049",
+    "source_ip": "10.0.3.17",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0398",
+    "timestamp": "2026-12-19T08:31:23",
+    "type": "login_success",
+    "asset_id": "AST-049",
+    "user_id": "USR-087",
+    "source_ip": "10.0.3.56",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0399",
+    "timestamp": "2026-12-19T09:29:52",
+    "type": "login_failed",
+    "asset_id": "AST-091",
+    "user_id": "USR-030",
+    "source_ip": "10.0.4.75",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0400",
+    "timestamp": "2026-12-19T09:55:30",
+    "type": "login_success",
+    "asset_id": "AST-159",
+    "user_id": "USR-070",
+    "source_ip": "10.0.2.70",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0401",
+    "timestamp": "2026-12-19T10:05:25",
+    "type": "file_access",
+    "asset_id": "AST-024",
+    "user_id": "USR-022",
+    "source_ip": "10.0.1.46",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0402",
+    "timestamp": "2026-12-19T10:59:38",
+    "type": "login_success",
+    "asset_id": "AST-079",
+    "user_id": "USR-041",
+    "source_ip": "10.0.1.30",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0403",
+    "timestamp": "2026-12-19T12:16:21",
+    "type": "login_success",
+    "asset_id": "AST-095",
+    "user_id": "USR-022",
+    "source_ip": "10.0.1.77",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0404",
+    "timestamp": "2026-12-19T15:44:22",
+    "type": "login_failed",
+    "asset_id": "AST-029",
+    "user_id": "USR-058",
+    "source_ip": "10.0.2.35",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0405",
+    "timestamp": "2026-12-19T19:17:53",
+    "type": "ids_alert",
+    "asset_id": "AST-041",
+    "user_id": null,
+    "source_ip": "10.0.2.74",
+    "details": {
+      "signature": "Lateral movement",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0406",
+    "timestamp": "2026-12-19T21:06:14",
+    "type": "login_success",
+    "asset_id": "AST-050",
+    "user_id": "USR-081",
+    "source_ip": "10.0.1.13",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0407",
+    "timestamp": "2026-12-19T22:48:33",
+    "type": "ids_alert",
+    "asset_id": "AST-033",
+    "user_id": null,
+    "source_ip": "10.0.4.20",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0408",
+    "timestamp": "2026-12-19T23:21:31",
+    "type": "file_access",
+    "asset_id": "AST-099",
+    "user_id": "USR-011",
+    "source_ip": "10.0.2.21",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0409",
+    "timestamp": "2026-12-20T01:46:37",
+    "type": "ids_alert",
+    "asset_id": "AST-036",
+    "user_id": null,
+    "source_ip": "10.0.1.56",
+    "details": {
+      "signature": "Malware beacon",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0410",
+    "timestamp": "2026-12-20T01:51:33",
+    "type": "login_success",
+    "asset_id": "AST-046",
+    "user_id": "USR-025",
+    "source_ip": "10.0.2.46",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0411",
+    "timestamp": "2026-12-20T07:56:43",
+    "type": "login_success",
+    "asset_id": "AST-003",
+    "user_id": "USR-067",
+    "source_ip": "10.0.2.17",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0412",
+    "timestamp": "2026-12-20T08:23:10",
+    "type": "login_success",
+    "asset_id": "AST-154",
+    "user_id": "USR-085",
+    "source_ip": "10.0.4.59",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0413",
+    "timestamp": "2026-12-20T10:48:39",
+    "type": "login_success",
+    "asset_id": "AST-191",
+    "user_id": "USR-072",
+    "source_ip": "10.0.4.71",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0414",
+    "timestamp": "2026-12-20T11:20:53",
+    "type": "config_change",
+    "asset_id": "AST-103",
+    "user_id": "USR-029",
+    "source_ip": "10.0.1.85",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0415",
+    "timestamp": "2026-12-20T13:30:05",
+    "type": "config_change",
+    "asset_id": "AST-022",
+    "user_id": "USR-006",
+    "source_ip": "10.0.2.64",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0416",
+    "timestamp": "2026-12-20T14:16:48",
+    "type": "login_failed",
+    "asset_id": "AST-078",
+    "user_id": "USR-089",
+    "source_ip": "10.0.4.21",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0417",
+    "timestamp": "2026-12-20T15:16:07",
+    "type": "config_change",
+    "asset_id": "AST-110",
+    "user_id": "USR-003",
+    "source_ip": "10.0.1.16",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0418",
+    "timestamp": "2026-12-20T17:03:52",
+    "type": "login_success",
+    "asset_id": "AST-109",
+    "user_id": "USR-023",
+    "source_ip": "10.0.3.46",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0419",
+    "timestamp": "2026-12-20T17:08:04",
+    "type": "config_change",
+    "asset_id": "AST-124",
+    "user_id": "USR-035",
+    "source_ip": "10.0.4.54",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0420",
+    "timestamp": "2026-12-20T17:19:44",
+    "type": "login_failed",
+    "asset_id": "AST-109",
+    "user_id": "USR-095",
+    "source_ip": "10.0.1.22",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0421",
+    "timestamp": "2026-12-20T17:53:05",
+    "type": "ids_alert",
+    "asset_id": "AST-100",
+    "user_id": null,
+    "source_ip": "10.0.2.33",
+    "details": {
+      "signature": "SQL injection",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0422",
+    "timestamp": "2026-12-20T20:12:50",
+    "type": "login_success",
+    "asset_id": "AST-020",
+    "user_id": "USR-047",
+    "source_ip": "10.0.1.40",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0423",
+    "timestamp": "2026-12-20T23:57:58",
+    "type": "config_change",
+    "asset_id": "AST-199",
+    "user_id": "USR-077",
+    "source_ip": "10.0.1.90",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0424",
+    "timestamp": "2026-12-21T01:38:29",
+    "type": "login_success",
+    "asset_id": "AST-114",
+    "user_id": "USR-030",
+    "source_ip": "10.0.4.88",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0425",
+    "timestamp": "2026-12-21T03:47:40",
+    "type": "file_access",
+    "asset_id": "AST-040",
+    "user_id": "USR-004",
+    "source_ip": "10.0.1.83",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0426",
+    "timestamp": "2026-12-21T04:03:24",
+    "type": "login_success",
+    "asset_id": "AST-161",
+    "user_id": "USR-082",
+    "source_ip": "10.0.2.66",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0427",
+    "timestamp": "2026-12-21T07:10:40",
+    "type": "login_failed",
+    "asset_id": "AST-178",
+    "user_id": "USR-053",
+    "source_ip": "10.0.3.27",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0428",
+    "timestamp": "2026-12-21T08:35:53",
+    "type": "config_change",
+    "asset_id": "AST-027",
+    "user_id": "USR-012",
+    "source_ip": "10.0.4.23",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0429",
+    "timestamp": "2026-12-21T09:52:50",
+    "type": "login_failed",
+    "asset_id": "AST-131",
+    "user_id": "USR-055",
+    "source_ip": "10.0.3.24",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0430",
+    "timestamp": "2026-12-21T09:53:17",
+    "type": "config_change",
+    "asset_id": "AST-165",
+    "user_id": "USR-087",
+    "source_ip": "10.0.3.65",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0431",
+    "timestamp": "2026-12-21T11:44:33",
+    "type": "login_success",
+    "asset_id": "AST-163",
+    "user_id": "USR-067",
+    "source_ip": "10.0.4.49",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0432",
+    "timestamp": "2026-12-21T15:00:48",
+    "type": "login_success",
+    "asset_id": "AST-163",
+    "user_id": "USR-090",
+    "source_ip": "10.0.3.82",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0433",
+    "timestamp": "2026-12-21T16:19:37",
+    "type": "config_change",
+    "asset_id": "AST-166",
+    "user_id": "USR-079",
+    "source_ip": "10.0.1.69",
+    "details": {
+      "change": "firewall_rule"
+    }
+  },
+  {
+    "event_id": "EVT-0434",
+    "timestamp": "2026-12-21T16:25:33",
+    "type": "login_failed",
+    "asset_id": "AST-079",
+    "user_id": "USR-090",
+    "source_ip": "10.0.2.53",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0435",
+    "timestamp": "2026-12-21T19:30:50",
+    "type": "login_success",
+    "asset_id": "AST-004",
+    "user_id": "USR-052",
+    "source_ip": "10.0.1.59",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0436",
+    "timestamp": "2026-12-21T20:57:39",
+    "type": "login_success",
+    "asset_id": "AST-093",
+    "user_id": "USR-054",
+    "source_ip": "10.0.1.47",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0437",
+    "timestamp": "2026-12-21T22:08:50",
+    "type": "config_change",
+    "asset_id": "AST-154",
+    "user_id": "USR-042",
+    "source_ip": "10.0.2.52",
+    "details": {
+      "change": "firewall_rule"
+    }
+  },
+  {
+    "event_id": "EVT-0438",
+    "timestamp": "2026-12-21T22:23:54",
+    "type": "login_success",
+    "asset_id": "AST-053",
+    "user_id": "USR-075",
+    "source_ip": "10.0.2.67",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0439",
+    "timestamp": "2026-12-21T23:43:15",
+    "type": "login_success",
+    "asset_id": "AST-003",
+    "user_id": "USR-014",
+    "source_ip": "10.0.4.73",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0440",
+    "timestamp": "2026-12-22T00:21:34",
+    "type": "login_success",
+    "asset_id": "AST-116",
+    "user_id": "USR-017",
+    "source_ip": "10.0.1.14",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0441",
+    "timestamp": "2026-12-22T02:33:33",
+    "type": "login_success",
+    "asset_id": "AST-032",
+    "user_id": "USR-063",
+    "source_ip": "10.0.2.12",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0442",
+    "timestamp": "2026-12-22T05:00:19",
+    "type": "file_access",
+    "asset_id": "AST-130",
+    "user_id": "USR-016",
+    "source_ip": "10.0.4.90",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0443",
+    "timestamp": "2026-12-22T05:49:55",
+    "type": "file_access",
+    "asset_id": "AST-069",
+    "user_id": "USR-019",
+    "source_ip": "10.0.1.11",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0444",
+    "timestamp": "2026-12-22T06:59:32",
+    "type": "file_access",
+    "asset_id": "AST-034",
+    "user_id": "USR-059",
+    "source_ip": "10.0.3.33",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0445",
+    "timestamp": "2026-12-22T08:29:50",
+    "type": "login_success",
+    "asset_id": "AST-029",
+    "user_id": "USR-013",
+    "source_ip": "10.0.2.52",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0446",
+    "timestamp": "2026-12-22T11:40:13",
+    "type": "ids_alert",
+    "asset_id": "AST-123",
+    "user_id": null,
+    "source_ip": "10.0.1.17",
+    "details": {
+      "signature": "Malware beacon",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0447",
+    "timestamp": "2026-12-22T12:56:33",
+    "type": "login_failed",
+    "asset_id": "AST-172",
+    "user_id": "USR-016",
+    "source_ip": "10.0.4.21",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0448",
+    "timestamp": "2026-12-22T13:05:46",
+    "type": "ids_alert",
+    "asset_id": "AST-184",
+    "user_id": null,
+    "source_ip": "10.0.4.76",
+    "details": {
+      "signature": "Port scan",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0449",
+    "timestamp": "2026-12-22T14:53:40",
+    "type": "config_change",
+    "asset_id": "AST-073",
+    "user_id": "USR-094",
+    "source_ip": "10.0.4.33",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0450",
+    "timestamp": "2026-12-22T16:49:17",
+    "type": "login_failed",
+    "asset_id": "AST-022",
+    "user_id": "USR-071",
+    "source_ip": "10.0.4.27",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0451",
+    "timestamp": "2026-12-22T18:55:57",
+    "type": "login_success",
+    "asset_id": "AST-039",
+    "user_id": "USR-096",
+    "source_ip": "10.0.4.62",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0452",
+    "timestamp": "2026-12-22T20:47:56",
+    "type": "ids_alert",
+    "asset_id": "AST-052",
+    "user_id": null,
+    "source_ip": "10.0.1.21",
+    "details": {
+      "signature": "Port scan",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0453",
+    "timestamp": "2026-12-22T23:02:38",
+    "type": "config_change",
+    "asset_id": "AST-096",
+    "user_id": "USR-011",
+    "source_ip": "10.0.4.43",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0454",
+    "timestamp": "2026-12-22T23:55:43",
+    "type": "login_failed",
+    "asset_id": "AST-169",
+    "user_id": "USR-089",
+    "source_ip": "10.0.3.89",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0455",
+    "timestamp": "2026-12-23T03:38:19",
+    "type": "privilege_escalation",
+    "asset_id": "AST-169",
+    "user_id": "USR-071",
+    "source_ip": "10.0.4.70",
+    "details": {
+      "from_level": 3,
+      "to_level": 4
+    }
+  },
+  {
+    "event_id": "EVT-0456",
+    "timestamp": "2026-12-23T05:14:09",
+    "type": "login_success",
+    "asset_id": "AST-005",
+    "user_id": "USR-069",
+    "source_ip": "10.0.1.58",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0457",
+    "timestamp": "2026-12-23T05:57:12",
+    "type": "login_success",
+    "asset_id": "AST-190",
+    "user_id": "USR-073",
+    "source_ip": "10.0.2.18",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0458",
+    "timestamp": "2026-12-23T06:07:48",
+    "type": "login_success",
+    "asset_id": "AST-046",
+    "user_id": "USR-051",
+    "source_ip": "10.0.2.18",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0459",
+    "timestamp": "2026-12-23T07:56:10",
+    "type": "file_access",
+    "asset_id": "AST-105",
+    "user_id": "USR-047",
+    "source_ip": "10.0.1.60",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0460",
+    "timestamp": "2026-12-23T09:01:43",
+    "type": "config_change",
+    "asset_id": "AST-093",
+    "user_id": "USR-081",
+    "source_ip": "10.0.2.43",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0461",
+    "timestamp": "2026-12-23T10:27:33",
+    "type": "login_success",
+    "asset_id": "AST-004",
+    "user_id": "USR-077",
+    "source_ip": "10.0.2.83",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0462",
+    "timestamp": "2026-12-23T12:04:03",
+    "type": "login_success",
+    "asset_id": "AST-021",
+    "user_id": "USR-055",
+    "source_ip": "10.0.1.12",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0463",
+    "timestamp": "2026-12-23T12:32:23",
+    "type": "privilege_escalation",
+    "asset_id": "AST-174",
+    "user_id": "USR-069",
+    "source_ip": "10.0.4.11",
+    "details": {
+      "from_level": 3,
+      "to_level": 4
+    }
+  },
+  {
+    "event_id": "EVT-0464",
+    "timestamp": "2026-12-23T14:51:10",
+    "type": "login_success",
+    "asset_id": "AST-029",
+    "user_id": "USR-003",
+    "source_ip": "10.0.1.36",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0465",
+    "timestamp": "2026-12-23T16:14:57",
+    "type": "login_success",
+    "asset_id": "AST-178",
+    "user_id": "USR-019",
+    "source_ip": "10.0.3.26",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0466",
+    "timestamp": "2026-12-23T16:23:02",
+    "type": "file_access",
+    "asset_id": "AST-164",
+    "user_id": "USR-029",
+    "source_ip": "10.0.4.89",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0467",
+    "timestamp": "2026-12-23T16:25:52",
+    "type": "login_success",
+    "asset_id": "AST-161",
+    "user_id": "USR-012",
+    "source_ip": "10.0.2.28",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0468",
+    "timestamp": "2026-12-23T17:46:34",
+    "type": "login_success",
+    "asset_id": "AST-057",
+    "user_id": "USR-038",
+    "source_ip": "10.0.1.31",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0469",
+    "timestamp": "2026-12-23T19:14:41",
+    "type": "login_success",
+    "asset_id": "AST-162",
+    "user_id": "USR-099",
+    "source_ip": "10.0.1.81",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0470",
+    "timestamp": "2026-12-23T22:09:57",
+    "type": "login_failed",
+    "asset_id": "AST-035",
+    "user_id": "USR-040",
+    "source_ip": "10.0.4.24",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0471",
+    "timestamp": "2026-12-23T22:12:46",
+    "type": "login_success",
+    "asset_id": "AST-076",
+    "user_id": "USR-093",
+    "source_ip": "10.0.4.56",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0472",
+    "timestamp": "2026-12-23T22:22:53",
+    "type": "file_access",
+    "asset_id": "AST-158",
+    "user_id": "USR-047",
+    "source_ip": "10.0.3.21",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0473",
+    "timestamp": "2026-12-23T22:42:24",
+    "type": "file_access",
+    "asset_id": "AST-157",
+    "user_id": "USR-019",
+    "source_ip": "10.0.4.36",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0474",
+    "timestamp": "2026-12-23T23:28:22",
+    "type": "file_access",
+    "asset_id": "AST-191",
+    "user_id": "USR-001",
+    "source_ip": "10.0.3.41",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0475",
+    "timestamp": "2026-12-24T01:06:04",
+    "type": "file_access",
+    "asset_id": "AST-069",
+    "user_id": "USR-003",
+    "source_ip": "10.0.1.50",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0476",
+    "timestamp": "2026-12-24T01:49:25",
+    "type": "login_failed",
+    "asset_id": "AST-109",
+    "user_id": "USR-057",
+    "source_ip": "10.0.4.30",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0477",
+    "timestamp": "2026-12-24T03:52:56",
+    "type": "file_access",
+    "asset_id": "AST-049",
+    "user_id": "USR-054",
+    "source_ip": "10.0.2.86",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0478",
+    "timestamp": "2026-12-24T04:03:55",
+    "type": "ids_alert",
+    "asset_id": "AST-135",
+    "user_id": null,
+    "source_ip": "10.0.1.63",
+    "details": {
+      "signature": "Lateral movement",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0479",
+    "timestamp": "2026-12-24T09:54:49",
+    "type": "config_change",
+    "asset_id": "AST-058",
+    "user_id": "USR-090",
+    "source_ip": "10.0.2.72",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0480",
+    "timestamp": "2026-12-24T11:36:54",
+    "type": "login_failed",
+    "asset_id": "AST-130",
+    "user_id": "USR-064",
+    "source_ip": "10.0.2.56",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0481",
+    "timestamp": "2026-12-24T13:01:01",
+    "type": "login_success",
+    "asset_id": "AST-058",
+    "user_id": "USR-008",
+    "source_ip": "10.0.1.28",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0482",
+    "timestamp": "2026-12-24T15:54:36",
+    "type": "ids_alert",
+    "asset_id": "AST-018",
+    "user_id": null,
+    "source_ip": "10.0.4.62",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0483",
+    "timestamp": "2026-12-24T16:54:48",
+    "type": "login_success",
+    "asset_id": "AST-165",
+    "user_id": "USR-008",
+    "source_ip": "10.0.1.29",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0484",
+    "timestamp": "2026-12-24T16:59:07",
+    "type": "login_success",
+    "asset_id": "AST-099",
+    "user_id": "USR-055",
+    "source_ip": "10.0.2.71",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0485",
+    "timestamp": "2026-12-24T19:31:26",
+    "type": "login_success",
+    "asset_id": "AST-171",
+    "user_id": "USR-094",
+    "source_ip": "10.0.1.29",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0486",
+    "timestamp": "2026-12-24T19:42:37",
+    "type": "login_success",
+    "asset_id": "AST-014",
+    "user_id": "USR-085",
+    "source_ip": "10.0.2.46",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0487",
+    "timestamp": "2026-12-24T21:07:43",
+    "type": "config_change",
+    "asset_id": "AST-128",
+    "user_id": "USR-036",
+    "source_ip": "10.0.4.46",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0488",
+    "timestamp": "2026-12-24T21:10:16",
+    "type": "config_change",
+    "asset_id": "AST-018",
+    "user_id": "USR-077",
+    "source_ip": "10.0.4.82",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0489",
+    "timestamp": "2026-12-24T21:45:59",
+    "type": "login_success",
+    "asset_id": "AST-138",
+    "user_id": "USR-032",
+    "source_ip": "10.0.3.16",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0490",
+    "timestamp": "2026-12-24T21:53:43",
+    "type": "file_access",
+    "asset_id": "AST-191",
+    "user_id": "USR-095",
+    "source_ip": "10.0.4.39",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0491",
+    "timestamp": "2026-12-24T23:02:07",
+    "type": "file_access",
+    "asset_id": "AST-126",
+    "user_id": "USR-061",
+    "source_ip": "10.0.3.64",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0492",
+    "timestamp": "2026-12-25T01:00:20",
+    "type": "login_success",
+    "asset_id": "AST-021",
+    "user_id": "USR-055",
+    "source_ip": "10.0.3.31",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0493",
+    "timestamp": "2026-12-25T02:17:21",
+    "type": "login_failed",
+    "asset_id": "AST-027",
+    "user_id": "USR-090",
+    "source_ip": "10.0.2.34",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0494",
+    "timestamp": "2026-12-25T03:46:28",
+    "type": "config_change",
+    "asset_id": "AST-193",
+    "user_id": "USR-092",
+    "source_ip": "10.0.3.11",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0495",
+    "timestamp": "2026-12-25T04:15:38",
+    "type": "login_failed",
+    "asset_id": "AST-032",
+    "user_id": "USR-018",
+    "source_ip": "10.0.3.65",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0496",
+    "timestamp": "2026-12-25T04:43:20",
+    "type": "ids_alert",
+    "asset_id": "AST-116",
+    "user_id": null,
+    "source_ip": "10.0.2.37",
+    "details": {
+      "signature": "SQL injection",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0497",
+    "timestamp": "2026-12-25T06:09:48",
+    "type": "login_success",
+    "asset_id": "AST-129",
+    "user_id": "USR-067",
+    "source_ip": "10.0.3.67",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0498",
+    "timestamp": "2026-12-25T06:39:27",
+    "type": "ids_alert",
+    "asset_id": "AST-072",
+    "user_id": null,
+    "source_ip": "10.0.4.19",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0499",
+    "timestamp": "2026-12-25T12:44:11",
+    "type": "login_failed",
+    "asset_id": "AST-197",
+    "user_id": "USR-084",
+    "source_ip": "10.0.4.50",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0500",
+    "timestamp": "2026-12-25T14:38:30",
+    "type": "login_success",
+    "asset_id": "AST-107",
+    "user_id": "USR-020",
+    "source_ip": "10.0.4.27",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0501",
+    "timestamp": "2026-12-25T15:10:59",
+    "type": "file_access",
+    "asset_id": "AST-167",
+    "user_id": "USR-052",
+    "source_ip": "10.0.3.20",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0502",
+    "timestamp": "2026-12-25T18:12:27",
+    "type": "login_success",
+    "asset_id": "AST-084",
+    "user_id": "USR-050",
+    "source_ip": "10.0.2.42",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0503",
+    "timestamp": "2026-12-25T18:48:35",
+    "type": "file_access",
+    "asset_id": "AST-110",
+    "user_id": "USR-044",
+    "source_ip": "10.0.2.35",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0504",
+    "timestamp": "2026-12-25T20:27:12",
+    "type": "file_access",
+    "asset_id": "AST-153",
+    "user_id": "USR-067",
+    "source_ip": "10.0.2.48",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0505",
+    "timestamp": "2026-12-25T21:44:25",
+    "type": "login_success",
+    "asset_id": "AST-002",
+    "user_id": "USR-007",
+    "source_ip": "10.0.2.41",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0506",
+    "timestamp": "2026-12-25T22:01:05",
+    "type": "login_success",
+    "asset_id": "AST-033",
+    "user_id": "USR-024",
+    "source_ip": "10.0.3.50",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0507",
+    "timestamp": "2026-12-25T22:18:03",
+    "type": "file_access",
+    "asset_id": "AST-181",
+    "user_id": "USR-063",
+    "source_ip": "10.0.1.19",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0508",
+    "timestamp": "2026-12-25T23:12:27",
+    "type": "login_success",
+    "asset_id": "AST-049",
+    "user_id": "USR-055",
+    "source_ip": "10.0.2.66",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0509",
+    "timestamp": "2026-12-25T23:23:53",
+    "type": "login_success",
+    "asset_id": "AST-055",
+    "user_id": "USR-003",
+    "source_ip": "10.0.3.42",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0510",
+    "timestamp": "2026-12-26T00:33:09",
+    "type": "file_access",
+    "asset_id": "AST-055",
+    "user_id": "USR-029",
+    "source_ip": "10.0.4.24",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0511",
+    "timestamp": "2026-12-26T03:17:02",
+    "type": "ids_alert",
+    "asset_id": "AST-039",
+    "user_id": null,
+    "source_ip": "10.0.4.39",
+    "details": {
+      "signature": "Port scan",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0512",
+    "timestamp": "2026-12-26T05:26:29",
+    "type": "file_access",
+    "asset_id": "AST-093",
+    "user_id": "USR-096",
+    "source_ip": "10.0.3.40",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0513",
+    "timestamp": "2026-12-26T05:48:14",
+    "type": "file_access",
+    "asset_id": "AST-106",
+    "user_id": "USR-039",
+    "source_ip": "10.0.4.23",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0514",
+    "timestamp": "2026-12-26T05:52:12",
+    "type": "login_success",
+    "asset_id": "AST-058",
+    "user_id": "USR-074",
+    "source_ip": "10.0.1.53",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0515",
+    "timestamp": "2026-12-26T07:26:28",
+    "type": "file_access",
+    "asset_id": "AST-152",
+    "user_id": "USR-035",
+    "source_ip": "10.0.4.55",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0516",
+    "timestamp": "2026-12-26T07:52:44",
+    "type": "file_access",
+    "asset_id": "AST-001",
+    "user_id": "USR-020",
+    "source_ip": "10.0.2.50",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0517",
+    "timestamp": "2026-12-26T08:25:45",
+    "type": "login_failed",
+    "asset_id": "AST-187",
+    "user_id": "USR-097",
+    "source_ip": "10.0.1.58",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0518",
+    "timestamp": "2026-12-26T08:55:25",
+    "type": "login_success",
+    "asset_id": "AST-021",
+    "user_id": "USR-074",
+    "source_ip": "10.0.2.64",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0519",
+    "timestamp": "2026-12-26T10:19:04",
+    "type": "file_access",
+    "asset_id": "AST-129",
+    "user_id": "USR-005",
+    "source_ip": "10.0.3.65",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0520",
+    "timestamp": "2026-12-26T13:51:01",
+    "type": "login_failed",
+    "asset_id": "AST-138",
+    "user_id": "USR-089",
+    "source_ip": "10.0.4.55",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0521",
+    "timestamp": "2026-12-26T16:05:56",
+    "type": "file_access",
+    "asset_id": "AST-171",
+    "user_id": "USR-032",
+    "source_ip": "10.0.4.76",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0522",
+    "timestamp": "2026-12-26T18:11:49",
+    "type": "login_success",
+    "asset_id": "AST-014",
+    "user_id": "USR-081",
+    "source_ip": "10.0.2.75",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0523",
+    "timestamp": "2026-12-26T18:55:09",
+    "type": "ids_alert",
+    "asset_id": "AST-078",
+    "user_id": null,
+    "source_ip": "10.0.4.79",
+    "details": {
+      "signature": "Malware beacon",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0524",
+    "timestamp": "2026-12-26T19:17:25",
+    "type": "login_failed",
+    "asset_id": "AST-111",
+    "user_id": "USR-095",
+    "source_ip": "10.0.2.55",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0525",
+    "timestamp": "2026-12-26T19:24:39",
+    "type": "login_success",
+    "asset_id": "AST-032",
+    "user_id": "USR-099",
+    "source_ip": "10.0.3.84",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0526",
+    "timestamp": "2026-12-26T21:41:11",
+    "type": "login_failed",
+    "asset_id": "AST-197",
+    "user_id": "USR-043",
+    "source_ip": "10.0.2.61",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0527",
+    "timestamp": "2026-12-26T21:44:14",
+    "type": "login_success",
+    "asset_id": "AST-116",
+    "user_id": "USR-044",
+    "source_ip": "10.0.4.87",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0528",
+    "timestamp": "2026-12-27T02:50:09",
+    "type": "login_success",
+    "asset_id": "AST-003",
+    "user_id": "USR-092",
+    "source_ip": "10.0.1.20",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0529",
+    "timestamp": "2026-12-27T05:02:20",
+    "type": "ids_alert",
+    "asset_id": "AST-101",
+    "user_id": null,
+    "source_ip": "10.0.4.26",
+    "details": {
+      "signature": "Lateral movement",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0530",
+    "timestamp": "2026-12-27T05:44:26",
+    "type": "ids_alert",
+    "asset_id": "AST-003",
+    "user_id": null,
+    "source_ip": "10.0.2.19",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0531",
+    "timestamp": "2026-12-27T06:48:10",
+    "type": "login_failed",
+    "asset_id": "AST-007",
+    "user_id": "USR-076",
+    "source_ip": "10.0.3.42",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0532",
+    "timestamp": "2026-12-27T08:39:27",
+    "type": "file_access",
+    "asset_id": "AST-042",
+    "user_id": "USR-022",
+    "source_ip": "10.0.1.32",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0533",
+    "timestamp": "2026-12-27T09:17:23",
+    "type": "config_change",
+    "asset_id": "AST-165",
+    "user_id": "USR-066",
+    "source_ip": "10.0.4.89",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0534",
+    "timestamp": "2026-12-27T09:58:54",
+    "type": "login_success",
+    "asset_id": "AST-062",
+    "user_id": "USR-044",
+    "source_ip": "10.0.3.76",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0535",
+    "timestamp": "2026-12-27T12:32:30",
+    "type": "login_success",
+    "asset_id": "AST-079",
+    "user_id": "USR-065",
+    "source_ip": "10.0.4.68",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0536",
+    "timestamp": "2026-12-27T13:03:21",
+    "type": "file_access",
+    "asset_id": "AST-103",
+    "user_id": "USR-093",
+    "source_ip": "10.0.1.87",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0537",
+    "timestamp": "2026-12-27T13:04:24",
+    "type": "file_access",
+    "asset_id": "AST-093",
+    "user_id": "USR-100",
+    "source_ip": "10.0.3.68",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0538",
+    "timestamp": "2026-12-27T14:07:29",
+    "type": "config_change",
+    "asset_id": "AST-110",
+    "user_id": "USR-087",
+    "source_ip": "10.0.1.22",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0539",
+    "timestamp": "2026-12-27T14:07:38",
+    "type": "login_success",
+    "asset_id": "AST-073",
+    "user_id": "USR-024",
+    "source_ip": "10.0.3.82",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0540",
+    "timestamp": "2026-12-27T17:59:34",
+    "type": "login_success",
+    "asset_id": "AST-078",
+    "user_id": "USR-096",
+    "source_ip": "10.0.2.87",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0541",
+    "timestamp": "2026-12-27T18:08:17",
+    "type": "login_failed",
+    "asset_id": "AST-017",
+    "user_id": "USR-085",
+    "source_ip": "10.0.3.15",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0542",
+    "timestamp": "2026-12-27T19:43:49",
+    "type": "ids_alert",
+    "asset_id": "AST-001",
+    "user_id": null,
+    "source_ip": "10.0.1.56",
+    "details": {
+      "signature": "SQL injection",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0543",
+    "timestamp": "2026-12-27T21:09:12",
+    "type": "login_success",
+    "asset_id": "AST-150",
+    "user_id": "USR-025",
+    "source_ip": "10.0.4.22",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0544",
+    "timestamp": "2026-12-28T05:53:35",
+    "type": "privilege_escalation",
+    "asset_id": "AST-091",
+    "user_id": "USR-049",
+    "source_ip": "10.0.3.59",
+    "details": {
+      "from_level": 1,
+      "to_level": 4
+    }
+  },
+  {
+    "event_id": "EVT-0545",
+    "timestamp": "2026-12-28T07:27:53",
+    "type": "login_success",
+    "asset_id": "AST-004",
+    "user_id": "USR-098",
+    "source_ip": "10.0.1.26",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0546",
+    "timestamp": "2026-12-28T07:43:39",
+    "type": "file_access",
+    "asset_id": "AST-138",
+    "user_id": "USR-092",
+    "source_ip": "10.0.1.36",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0547",
+    "timestamp": "2026-12-28T09:21:43",
+    "type": "file_access",
+    "asset_id": "AST-123",
+    "user_id": "USR-076",
+    "source_ip": "10.0.3.30",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0548",
+    "timestamp": "2026-12-28T11:01:49",
+    "type": "login_success",
+    "asset_id": "AST-098",
+    "user_id": "USR-055",
+    "source_ip": "10.0.3.86",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0549",
+    "timestamp": "2026-12-28T11:03:20",
+    "type": "login_failed",
+    "asset_id": "AST-006",
+    "user_id": "USR-008",
+    "source_ip": "10.0.3.87",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0550",
+    "timestamp": "2026-12-28T11:10:25",
+    "type": "login_success",
+    "asset_id": "AST-080",
+    "user_id": "USR-071",
+    "source_ip": "10.0.4.22",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0551",
+    "timestamp": "2026-12-28T11:39:26",
+    "type": "login_success",
+    "asset_id": "AST-122",
+    "user_id": "USR-085",
+    "source_ip": "10.0.4.47",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0552",
+    "timestamp": "2026-12-28T13:23:25",
+    "type": "login_failed",
+    "asset_id": "AST-029",
+    "user_id": "USR-093",
+    "source_ip": "10.0.1.54",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0553",
+    "timestamp": "2026-12-28T15:29:18",
+    "type": "config_change",
+    "asset_id": "AST-053",
+    "user_id": "USR-017",
+    "source_ip": "10.0.3.65",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0554",
+    "timestamp": "2026-12-28T17:35:41",
+    "type": "login_success",
+    "asset_id": "AST-197",
+    "user_id": "USR-015",
+    "source_ip": "10.0.2.64",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0555",
+    "timestamp": "2026-12-28T19:04:15",
+    "type": "login_success",
+    "asset_id": "AST-149",
+    "user_id": "USR-007",
+    "source_ip": "10.0.4.30",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0556",
+    "timestamp": "2026-12-28T19:04:48",
+    "type": "file_access",
+    "asset_id": "AST-180",
+    "user_id": "USR-071",
+    "source_ip": "10.0.3.54",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0557",
+    "timestamp": "2026-12-28T19:30:46",
+    "type": "file_access",
+    "asset_id": "AST-140",
+    "user_id": "USR-042",
+    "source_ip": "10.0.3.44",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0558",
+    "timestamp": "2026-12-28T19:46:08",
+    "type": "login_success",
+    "asset_id": "AST-121",
+    "user_id": "USR-018",
+    "source_ip": "10.0.4.37",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0559",
+    "timestamp": "2026-12-28T22:13:54",
+    "type": "file_access",
+    "asset_id": "AST-156",
+    "user_id": "USR-074",
+    "source_ip": "10.0.4.36",
+    "details": {
+      "path": "/data/backup.tar",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0560",
+    "timestamp": "2026-12-28T22:28:21",
+    "type": "login_failed",
+    "asset_id": "AST-195",
+    "user_id": "USR-020",
+    "source_ip": "10.0.2.39",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0561",
+    "timestamp": "2026-12-28T22:31:26",
+    "type": "login_success",
+    "asset_id": "AST-062",
+    "user_id": "USR-099",
+    "source_ip": "10.0.1.12",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0562",
+    "timestamp": "2026-12-28T23:41:19",
+    "type": "login_success",
+    "asset_id": "AST-093",
+    "user_id": "USR-080",
+    "source_ip": "10.0.1.59",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0563",
+    "timestamp": "2026-12-29T01:33:13",
+    "type": "ids_alert",
+    "asset_id": "AST-177",
+    "user_id": null,
+    "source_ip": "10.0.1.52",
+    "details": {
+      "signature": "SQL injection",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0564",
+    "timestamp": "2026-12-29T01:54:00",
+    "type": "login_failed",
+    "asset_id": "AST-002",
+    "user_id": "USR-009",
+    "source_ip": "10.0.1.34",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0565",
+    "timestamp": "2026-12-29T02:45:52",
+    "type": "login_success",
+    "asset_id": "AST-039",
+    "user_id": "USR-089",
+    "source_ip": "10.0.1.16",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0566",
+    "timestamp": "2026-12-29T02:47:33",
+    "type": "login_failed",
+    "asset_id": "AST-105",
+    "user_id": "USR-059",
+    "source_ip": "10.0.3.13",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0567",
+    "timestamp": "2026-12-29T03:57:08",
+    "type": "login_success",
+    "asset_id": "AST-050",
+    "user_id": "USR-090",
+    "source_ip": "10.0.4.22",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0568",
+    "timestamp": "2026-12-29T04:24:05",
+    "type": "ids_alert",
+    "asset_id": "AST-065",
+    "user_id": null,
+    "source_ip": "10.0.3.56",
+    "details": {
+      "signature": "Lateral movement",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0569",
+    "timestamp": "2026-12-29T07:56:48",
+    "type": "login_failed",
+    "asset_id": "AST-178",
+    "user_id": "USR-052",
+    "source_ip": "10.0.4.48",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0570",
+    "timestamp": "2026-12-29T09:24:49",
+    "type": "config_change",
+    "asset_id": "AST-019",
+    "user_id": "USR-053",
+    "source_ip": "10.0.1.59",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0571",
+    "timestamp": "2026-12-29T11:31:01",
+    "type": "privilege_escalation",
+    "asset_id": "AST-017",
+    "user_id": "USR-029",
+    "source_ip": "10.0.2.31",
+    "details": {
+      "from_level": 1,
+      "to_level": 5
+    }
+  },
+  {
+    "event_id": "EVT-0572",
+    "timestamp": "2026-12-29T12:20:15",
+    "type": "config_change",
+    "asset_id": "AST-009",
+    "user_id": "USR-056",
+    "source_ip": "10.0.4.67",
+    "details": {
+      "change": "service_restart"
+    }
+  },
+  {
+    "event_id": "EVT-0573",
+    "timestamp": "2026-12-29T12:35:15",
+    "type": "login_failed",
+    "asset_id": "AST-185",
+    "user_id": "USR-095",
+    "source_ip": "10.0.3.37",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0574",
+    "timestamp": "2026-12-29T17:32:20",
+    "type": "login_success",
+    "asset_id": "AST-045",
+    "user_id": "USR-029",
+    "source_ip": "10.0.2.53",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0575",
+    "timestamp": "2026-12-29T19:57:57",
+    "type": "file_access",
+    "asset_id": "AST-174",
+    "user_id": "USR-013",
+    "source_ip": "10.0.1.46",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0576",
+    "timestamp": "2026-12-29T20:29:27",
+    "type": "login_failed",
+    "asset_id": "AST-095",
+    "user_id": "USR-088",
+    "source_ip": "10.0.3.40",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0577",
+    "timestamp": "2026-12-29T23:04:49",
+    "type": "config_change",
+    "asset_id": "AST-109",
+    "user_id": "USR-094",
+    "source_ip": "10.0.2.85",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0578",
+    "timestamp": "2026-12-30T00:32:25",
+    "type": "login_success",
+    "asset_id": "AST-109",
+    "user_id": "USR-088",
+    "source_ip": "10.0.3.83",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0579",
+    "timestamp": "2026-12-30T01:45:50",
+    "type": "ids_alert",
+    "asset_id": "AST-157",
+    "user_id": null,
+    "source_ip": "10.0.2.17",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0580",
+    "timestamp": "2026-12-30T04:49:19",
+    "type": "login_success",
+    "asset_id": "AST-037",
+    "user_id": "USR-067",
+    "source_ip": "10.0.1.26",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0581",
+    "timestamp": "2026-12-30T07:27:46",
+    "type": "file_access",
+    "asset_id": "AST-162",
+    "user_id": "USR-041",
+    "source_ip": "10.0.4.14",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0582",
+    "timestamp": "2026-12-30T09:12:50",
+    "type": "ids_alert",
+    "asset_id": "AST-022",
+    "user_id": null,
+    "source_ip": "10.0.4.50",
+    "details": {
+      "signature": "SQL injection",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0583",
+    "timestamp": "2026-12-30T09:40:54",
+    "type": "ids_alert",
+    "asset_id": "AST-163",
+    "user_id": null,
+    "source_ip": "10.0.2.78",
+    "details": {
+      "signature": "Malware beacon",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0584",
+    "timestamp": "2026-12-30T10:23:05",
+    "type": "ids_alert",
+    "asset_id": "AST-152",
+    "user_id": null,
+    "source_ip": "10.0.3.24",
+    "details": {
+      "signature": "Malware beacon",
+      "severity": "low"
+    }
+  },
+  {
+    "event_id": "EVT-0585",
+    "timestamp": "2026-12-30T12:23:32",
+    "type": "login_success",
+    "asset_id": "AST-189",
+    "user_id": "USR-065",
+    "source_ip": "10.0.3.73",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0586",
+    "timestamp": "2026-12-30T12:58:08",
+    "type": "login_success",
+    "asset_id": "AST-030",
+    "user_id": "USR-091",
+    "source_ip": "10.0.3.69",
+    "details": {
+      "method": "rdp"
+    }
+  },
+  {
+    "event_id": "EVT-0587",
+    "timestamp": "2026-12-30T13:03:56",
+    "type": "ids_alert",
+    "asset_id": "AST-146",
+    "user_id": null,
+    "source_ip": "10.0.2.52",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "high"
+    }
+  },
+  {
+    "event_id": "EVT-0588",
+    "timestamp": "2026-12-30T13:42:32",
+    "type": "login_success",
+    "asset_id": "AST-059",
+    "user_id": "USR-055",
+    "source_ip": "10.0.3.21",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0589",
+    "timestamp": "2026-12-30T14:08:34",
+    "type": "privilege_escalation",
+    "asset_id": "AST-027",
+    "user_id": "USR-095",
+    "source_ip": "10.0.1.56",
+    "details": {
+      "from_level": 1,
+      "to_level": 5
+    }
+  },
+  {
+    "event_id": "EVT-0590",
+    "timestamp": "2026-12-30T19:06:38",
+    "type": "file_access",
+    "asset_id": "AST-108",
+    "user_id": "USR-007",
+    "source_ip": "10.0.3.37",
+    "details": {
+      "path": "/var/log/auth.log",
+      "mode": "write"
+    }
+  },
+  {
+    "event_id": "EVT-0591",
+    "timestamp": "2026-12-30T20:49:12",
+    "type": "login_failed",
+    "asset_id": "AST-081",
+    "user_id": "USR-067",
+    "source_ip": "10.0.2.22",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0592",
+    "timestamp": "2026-12-30T21:10:00",
+    "type": "login_success",
+    "asset_id": "AST-031",
+    "user_id": "USR-027",
+    "source_ip": "10.0.2.47",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0593",
+    "timestamp": "2026-12-30T21:59:37",
+    "type": "file_access",
+    "asset_id": "AST-165",
+    "user_id": "USR-092",
+    "source_ip": "10.0.4.85",
+    "details": {
+      "path": "/etc/shadow",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0594",
+    "timestamp": "2026-12-31T01:41:31",
+    "type": "config_change",
+    "asset_id": "AST-195",
+    "user_id": "USR-035",
+    "source_ip": "10.0.4.53",
+    "details": {
+      "change": "user_added"
+    }
+  },
+  {
+    "event_id": "EVT-0595",
+    "timestamp": "2026-12-31T02:10:37",
+    "type": "login_success",
+    "asset_id": "AST-027",
+    "user_id": "USR-035",
+    "source_ip": "10.0.3.43",
+    "details": {
+      "method": "web"
+    }
+  },
+  {
+    "event_id": "EVT-0596",
+    "timestamp": "2026-12-31T03:21:51",
+    "type": "file_access",
+    "asset_id": "AST-031",
+    "user_id": "USR-085",
+    "source_ip": "10.0.2.12",
+    "details": {
+      "path": "C:\\Finance\\budget.xlsx",
+      "mode": "read"
+    }
+  },
+  {
+    "event_id": "EVT-0597",
+    "timestamp": "2026-12-31T05:15:43",
+    "type": "login_success",
+    "asset_id": "AST-103",
+    "user_id": "USR-082",
+    "source_ip": "10.0.1.36",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0598",
+    "timestamp": "2026-12-31T05:46:30",
+    "type": "login_success",
+    "asset_id": "AST-010",
+    "user_id": "USR-031",
+    "source_ip": "10.0.4.52",
+    "details": {
+      "method": "ssh"
+    }
+  },
+  {
+    "event_id": "EVT-0599",
+    "timestamp": "2026-12-31T07:16:20",
+    "type": "ids_alert",
+    "asset_id": "AST-069",
+    "user_id": null,
+    "source_ip": "10.0.3.41",
+    "details": {
+      "signature": "Suspicious DNS",
+      "severity": "medium"
+    }
+  },
+  {
+    "event_id": "EVT-0600",
+    "timestamp": "2026-12-31T07:29:17",
+    "type": "login_success",
+    "asset_id": "AST-063",
+    "user_id": "USR-059",
+    "source_ip": "10.0.4.22",
+    "details": {
+      "method": "web"
+    }
+  }
+]

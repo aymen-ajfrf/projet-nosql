@@ -1,0 +1,1541 @@
+[
+  {
+    "cve_id": "CVE-2020-45046",
+    "description": "Vulnérabilité de type fuite d'informations dans ldap openldap-2.4 (donnée synthétique).",
+    "cvss": 7.5,
+    "severity": "high",
+    "affected_services": [
+      "SVC-040",
+      "SVC-043"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2024-02-09"
+  },
+  {
+    "cve_id": "CVE-2024-38943",
+    "description": "Vulnérabilité de type déni de service dans elasticsearch 8.11 (donnée synthétique).",
+    "cvss": 2.7,
+    "severity": "low",
+    "affected_services": [
+      "SVC-060",
+      "SVC-003"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2019-10-05"
+  },
+  {
+    "cve_id": "CVE-2025-29005",
+    "description": "Vulnérabilité de type déni de service dans apache 2.4.52 (donnée synthétique).",
+    "cvss": 3.1,
+    "severity": "low",
+    "affected_services": [
+      "SVC-005",
+      "SVC-019",
+      "SVC-031"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2021-05-09"
+  },
+  {
+    "cve_id": "CVE-2024-14700",
+    "description": "Vulnérabilité de type fuite d'informations dans apache 2.4.41 (donnée synthétique).",
+    "cvss": 7.8,
+    "severity": "high",
+    "affected_services": [
+      "SVC-004",
+      "SVC-007",
+      "SVC-037"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2025-10-13"
+  },
+  {
+    "cve_id": "CVE-2025-47321",
+    "description": "Vulnérabilité de type déni de service dans smb 2.1 (donnée synthétique).",
+    "cvss": 8.8,
+    "severity": "high",
+    "affected_services": [
+      "SVC-028",
+      "SVC-039"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2022-12-20"
+  },
+  {
+    "cve_id": "CVE-2020-41258",
+    "description": "Vulnérabilité de type contournement d'authentification dans redis 6.2 (donnée synthétique).",
+    "cvss": 7.1,
+    "severity": "high",
+    "affected_services": [
+      "SVC-032",
+      "SVC-034",
+      "SVC-047"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2021-08-11"
+  },
+  {
+    "cve_id": "CVE-2024-20037",
+    "description": "Vulnérabilité de type contournement d'authentification dans nginx 1.18 (donnée synthétique).",
+    "cvss": 2.9,
+    "severity": "low",
+    "affected_services": [
+      "SVC-001"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2021-04-29"
+  },
+  {
+    "cve_id": "CVE-2025-41324",
+    "description": "Vulnérabilité de type fuite d'informations dans rdp 11.0 (donnée synthétique).",
+    "cvss": 4.7,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-027",
+      "SVC-003"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2021-04-04"
+  },
+  {
+    "cve_id": "CVE-2024-19456",
+    "description": "Vulnérabilité de type fuite d'informations dans postgresql 16 (donnée synthétique).",
+    "cvss": 4.5,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-051",
+      "SVC-005"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2020-04-11"
+  },
+  {
+    "cve_id": "CVE-2024-22842",
+    "description": "Vulnérabilité de type exécution de code à distance dans rdp 10.1 (donnée synthétique).",
+    "cvss": 6.6,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-026",
+      "SVC-047"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2022-10-16"
+  },
+  {
+    "cve_id": "CVE-2024-32398",
+    "description": "Vulnérabilité de type contournement d'authentification dans mssql 2017 (donnée synthétique).",
+    "cvss": 7.2,
+    "severity": "high",
+    "affected_services": [
+      "SVC-052",
+      "SVC-003"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2025-01-08"
+  },
+  {
+    "cve_id": "CVE-2021-31308",
+    "description": "Vulnérabilité de type fuite d'informations dans elasticsearch 8.11 (donnée synthétique).",
+    "cvss": 2.4,
+    "severity": "low",
+    "affected_services": [
+      "SVC-060",
+      "SVC-048"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2022-07-16"
+  },
+  {
+    "cve_id": "CVE-2023-36119",
+    "description": "Vulnérabilité de type déni de service dans openssh 8.9 (donnée synthétique).",
+    "cvss": 6.6,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-014"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2022-12-19"
+  },
+  {
+    "cve_id": "CVE-2019-10784",
+    "description": "Vulnérabilité de type contournement d'authentification dans mssql 2022 (donnée synthétique).",
+    "cvss": 4.7,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-054",
+      "SVC-002"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2025-05-27"
+  },
+  {
+    "cve_id": "CVE-2023-26530",
+    "description": "Vulnérabilité de type déni de service dans ftp pureftpd-1.0 (donnée synthétique).",
+    "cvss": 2.9,
+    "severity": "low",
+    "affected_services": [
+      "SVC-039"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2019-05-10"
+  },
+  {
+    "cve_id": "CVE-2021-28123",
+    "description": "Vulnérabilité de type déni de service dans redis 6.2 (donnée synthétique).",
+    "cvss": 9.0,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-032"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2021-06-04"
+  },
+  {
+    "cve_id": "CVE-2023-20812",
+    "description": "Vulnérabilité de type exécution de code à distance dans tomcat 10.0 (donnée synthétique).",
+    "cvss": 5.0,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-008"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2023-12-23"
+  },
+  {
+    "cve_id": "CVE-2023-2634",
+    "description": "Vulnérabilité de type déni de service dans elasticsearch 7.10 (donnée synthétique).",
+    "cvss": 3.2,
+    "severity": "low",
+    "affected_services": [
+      "SVC-058",
+      "SVC-033"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2024-11-14"
+  },
+  {
+    "cve_id": "CVE-2021-22452",
+    "description": "Vulnérabilité de type fuite d'informations dans postgresql 14 (donnée synthétique).",
+    "cvss": 9.0,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-050"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2019-05-30"
+  },
+  {
+    "cve_id": "CVE-2022-26400",
+    "description": "Vulnérabilité de type fuite d'informations dans tomcat 10.0 (donnée synthétique).",
+    "cvss": 9.5,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-008",
+      "SVC-001",
+      "SVC-020"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2019-07-08"
+  },
+  {
+    "cve_id": "CVE-2019-35116",
+    "description": "Vulnérabilité de type élévation de privilèges dans nginx 1.22 (donnée synthétique).",
+    "cvss": 8.1,
+    "severity": "high",
+    "affected_services": [
+      "SVC-002",
+      "SVC-037"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2022-02-07"
+  },
+  {
+    "cve_id": "CVE-2023-21915",
+    "description": "Vulnérabilité de type élévation de privilèges dans kerberos mit-1.18 (donnée synthétique).",
+    "cvss": 4.2,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-043",
+      "SVC-008"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2025-04-11"
+  },
+  {
+    "cve_id": "CVE-2023-7709",
+    "description": "Vulnérabilité de type déni de service dans rabbitmq 3.11 (donnée synthétique).",
+    "cvss": 4.8,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-035"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2022-03-06"
+  },
+  {
+    "cve_id": "CVE-2023-17044",
+    "description": "Vulnérabilité de type déni de service dans apache 2.4.52 (donnée synthétique).",
+    "cvss": 4.5,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-005"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2019-04-29"
+  },
+  {
+    "cve_id": "CVE-2022-45269",
+    "description": "Vulnérabilité de type exécution de code à distance dans tomcat 9.0 (donnée synthétique).",
+    "cvss": 5.1,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-007"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2025-09-07"
+  },
+  {
+    "cve_id": "CVE-2023-42252",
+    "description": "Vulnérabilité de type élévation de privilèges dans ldap openldap-2.4 (donnée synthétique).",
+    "cvss": 4.5,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-040",
+      "SVC-023"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2024-12-25"
+  },
+  {
+    "cve_id": "CVE-2019-31519",
+    "description": "Vulnérabilité de type contournement d'authentification dans tomcat 10.1 (donnée synthétique).",
+    "cvss": 8.4,
+    "severity": "high",
+    "affected_services": [
+      "SVC-009",
+      "SVC-006",
+      "SVC-053"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2024-03-21"
+  },
+  {
+    "cve_id": "CVE-2022-16184",
+    "description": "Vulnérabilité de type fuite d'informations dans iis 8.5 (donnée synthétique).",
+    "cvss": 8.9,
+    "severity": "high",
+    "affected_services": [
+      "SVC-010"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2021-01-21"
+  },
+  {
+    "cve_id": "CVE-2024-44593",
+    "description": "Vulnérabilité de type contournement d'authentification dans postgresql 16 (donnée synthétique).",
+    "cvss": 9.1,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-051",
+      "SVC-056"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2020-04-07"
+  },
+  {
+    "cve_id": "CVE-2021-32368",
+    "description": "Vulnérabilité de type déni de service dans mongodb 4.4 (donnée synthétique).",
+    "cvss": 4.3,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-055",
+      "SVC-011"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2020-02-26"
+  },
+  {
+    "cve_id": "CVE-2022-47810",
+    "description": "Vulnérabilité de type exécution de code à distance dans dns dnsmasq-2.89 (donnée synthétique).",
+    "cvss": 6.4,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-021"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2023-06-30"
+  },
+  {
+    "cve_id": "CVE-2023-28095",
+    "description": "Vulnérabilité de type élévation de privilèges dans ldap openldap-2.4 (donnée synthétique).",
+    "cvss": 3.9,
+    "severity": "low",
+    "affected_services": [
+      "SVC-040"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2022-10-27"
+  },
+  {
+    "cve_id": "CVE-2020-46485",
+    "description": "Vulnérabilité de type fuite d'informations dans smb 2.1 (donnée synthétique).",
+    "cvss": 8.3,
+    "severity": "high",
+    "affected_services": [
+      "SVC-028",
+      "SVC-051",
+      "SVC-037"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2019-11-16"
+  },
+  {
+    "cve_id": "CVE-2024-47655",
+    "description": "Vulnérabilité de type contournement d'authentification dans mssql 2022 (donnée synthétique).",
+    "cvss": 6.7,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-054",
+      "SVC-032",
+      "SVC-008"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2023-12-29"
+  },
+  {
+    "cve_id": "CVE-2020-21187",
+    "description": "Vulnérabilité de type fuite d'informations dans apache 2.4.52 (donnée synthétique).",
+    "cvss": 2.9,
+    "severity": "low",
+    "affected_services": [
+      "SVC-005",
+      "SVC-039"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2024-07-17"
+  },
+  {
+    "cve_id": "CVE-2024-44264",
+    "description": "Vulnérabilité de type élévation de privilèges dans apache 2.4.58 (donnée synthétique).",
+    "cvss": 3.7,
+    "severity": "low",
+    "affected_services": [
+      "SVC-006"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2019-01-01"
+  },
+  {
+    "cve_id": "CVE-2025-10615",
+    "description": "Vulnérabilité de type contournement d'authentification dans smb 3.0 (donnée synthétique).",
+    "cvss": 6.3,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-029"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2021-04-22"
+  },
+  {
+    "cve_id": "CVE-2024-21748",
+    "description": "Vulnérabilité de type déni de service dans ftp vsftpd-3.0 (donnée synthétique).",
+    "cvss": 9.3,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-037",
+      "SVC-051"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2022-11-11"
+  },
+  {
+    "cve_id": "CVE-2019-39189",
+    "description": "Vulnérabilité de type contournement d'authentification dans ldap openldap-2.4 (donnée synthétique).",
+    "cvss": 9.9,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-040"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2019-09-13"
+  },
+  {
+    "cve_id": "CVE-2021-36971",
+    "description": "Vulnérabilité de type déni de service dans nginx 1.18 (donnée synthétique).",
+    "cvss": 7.6,
+    "severity": "high",
+    "affected_services": [
+      "SVC-001"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2019-05-08"
+  },
+  {
+    "cve_id": "CVE-2020-29292",
+    "description": "Vulnérabilité de type contournement d'authentification dans rdp 10.1 (donnée synthétique).",
+    "cvss": 7.7,
+    "severity": "high",
+    "affected_services": [
+      "SVC-026",
+      "SVC-041",
+      "SVC-021"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2020-12-11"
+  },
+  {
+    "cve_id": "CVE-2022-10114",
+    "description": "Vulnérabilité de type déni de service dans rabbitmq 3.12 (donnée synthétique).",
+    "cvss": 5.1,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-036"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2020-05-29"
+  },
+  {
+    "cve_id": "CVE-2020-1760",
+    "description": "Vulnérabilité de type contournement d'authentification dans ldap ad-ldap-2019 (donnée synthétique).",
+    "cvss": 2.1,
+    "severity": "low",
+    "affected_services": [
+      "SVC-042"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2020-07-10"
+  },
+  {
+    "cve_id": "CVE-2019-9992",
+    "description": "Vulnérabilité de type fuite d'informations dans mongodb 6.0 (donnée synthétique).",
+    "cvss": 9.1,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-056",
+      "SVC-030"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2024-02-05"
+  },
+  {
+    "cve_id": "CVE-2023-28795",
+    "description": "Vulnérabilité de type élévation de privilèges dans mssql 2019 (donnée synthétique).",
+    "cvss": 4.8,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-053",
+      "SVC-029",
+      "SVC-025"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2024-08-02"
+  },
+  {
+    "cve_id": "CVE-2025-48901",
+    "description": "Vulnérabilité de type contournement d'authentification dans mysql 5.7 (donnée synthétique).",
+    "cvss": 6.0,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-046"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2019-05-18"
+  },
+  {
+    "cve_id": "CVE-2019-38234",
+    "description": "Vulnérabilité de type contournement d'authentification dans mysql 5.7 (donnée synthétique).",
+    "cvss": 2.9,
+    "severity": "low",
+    "affected_services": [
+      "SVC-046",
+      "SVC-024"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2024-11-26"
+  },
+  {
+    "cve_id": "CVE-2025-19312",
+    "description": "Vulnérabilité de type fuite d'informations dans rabbitmq 3.8 (donnée synthétique).",
+    "cvss": 6.2,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-034",
+      "SVC-006"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2019-11-16"
+  },
+  {
+    "cve_id": "CVE-2024-42529",
+    "description": "Vulnérabilité de type déni de service dans mssql 2017 (donnée synthétique).",
+    "cvss": 6.9,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-052",
+      "SVC-038",
+      "SVC-020"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2024-02-03"
+  },
+  {
+    "cve_id": "CVE-2023-31751",
+    "description": "Vulnérabilité de type déni de service dans mysql 8.0 (donnée synthétique).",
+    "cvss": 4.8,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-047",
+      "SVC-022",
+      "SVC-027"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2025-09-13"
+  },
+  {
+    "cve_id": "CVE-2024-20927",
+    "description": "Vulnérabilité de type élévation de privilèges dans smtp postfix-3.6 (donnée synthétique).",
+    "cvss": 5.8,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-017",
+      "SVC-004",
+      "SVC-041"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2022-04-10"
+  },
+  {
+    "cve_id": "CVE-2025-49324",
+    "description": "Vulnérabilité de type fuite d'informations dans nginx 1.22 (donnée synthétique).",
+    "cvss": 2.7,
+    "severity": "low",
+    "affected_services": [
+      "SVC-002",
+      "SVC-019",
+      "SVC-032"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2021-10-29"
+  },
+  {
+    "cve_id": "CVE-2020-41356",
+    "description": "Vulnérabilité de type exécution de code à distance dans smtp exim-4.96 (donnée synthétique).",
+    "cvss": 4.1,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-018",
+      "SVC-055"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2020-09-11"
+  },
+  {
+    "cve_id": "CVE-2024-30271",
+    "description": "Vulnérabilité de type élévation de privilèges dans mssql 2017 (donnée synthétique).",
+    "cvss": 4.1,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-052",
+      "SVC-012"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2019-05-16"
+  },
+  {
+    "cve_id": "CVE-2021-6531",
+    "description": "Vulnérabilité de type élévation de privilèges dans ftp pureftpd-1.0 (donnée synthétique).",
+    "cvss": 9.5,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-039"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2023-08-19"
+  },
+  {
+    "cve_id": "CVE-2025-26111",
+    "description": "Vulnérabilité de type élévation de privilèges dans kerberos mit-1.18 (donnée synthétique).",
+    "cvss": 5.5,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-043"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2022-11-14"
+  },
+  {
+    "cve_id": "CVE-2019-43091",
+    "description": "Vulnérabilité de type élévation de privilèges dans postgresql 12 (donnée synthétique).",
+    "cvss": 2.9,
+    "severity": "low",
+    "affected_services": [
+      "SVC-049",
+      "SVC-053"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2024-05-04"
+  },
+  {
+    "cve_id": "CVE-2024-35899",
+    "description": "Vulnérabilité de type contournement d'authentification dans rdp 10.0 (donnée synthétique).",
+    "cvss": 7.5,
+    "severity": "high",
+    "affected_services": [
+      "SVC-025"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2023-11-16"
+  },
+  {
+    "cve_id": "CVE-2019-19926",
+    "description": "Vulnérabilité de type fuite d'informations dans rdp 10.0 (donnée synthétique).",
+    "cvss": 4.5,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-025",
+      "SVC-044"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2024-12-16"
+  },
+  {
+    "cve_id": "CVE-2024-24188",
+    "description": "Vulnérabilité de type déni de service dans ldap openldap-2.4 (donnée synthétique).",
+    "cvss": 7.2,
+    "severity": "high",
+    "affected_services": [
+      "SVC-040",
+      "SVC-059"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2020-02-07"
+  },
+  {
+    "cve_id": "CVE-2021-43883",
+    "description": "Vulnérabilité de type élévation de privilèges dans rdp 10.1 (donnée synthétique).",
+    "cvss": 7.4,
+    "severity": "high",
+    "affected_services": [
+      "SVC-026",
+      "SVC-030",
+      "SVC-050"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2021-03-09"
+  },
+  {
+    "cve_id": "CVE-2023-23112",
+    "description": "Vulnérabilité de type exécution de code à distance dans dns dnsmasq-2.89 (donnée synthétique).",
+    "cvss": 6.4,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-021"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2020-02-05"
+  },
+  {
+    "cve_id": "CVE-2023-7809",
+    "description": "Vulnérabilité de type déni de service dans vpn openvpn-2.5 (donnée synthétique).",
+    "cvss": 7.8,
+    "severity": "high",
+    "affected_services": [
+      "SVC-023",
+      "SVC-015"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2020-01-12"
+  },
+  {
+    "cve_id": "CVE-2019-39937",
+    "description": "Vulnérabilité de type exécution de code à distance dans ftp pureftpd-1.0 (donnée synthétique).",
+    "cvss": 7.1,
+    "severity": "high",
+    "affected_services": [
+      "SVC-039"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2023-03-20"
+  },
+  {
+    "cve_id": "CVE-2024-43461",
+    "description": "Vulnérabilité de type élévation de privilèges dans mssql 2017 (donnée synthétique).",
+    "cvss": 2.9,
+    "severity": "low",
+    "affected_services": [
+      "SVC-052",
+      "SVC-012",
+      "SVC-058"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2019-11-07"
+  },
+  {
+    "cve_id": "CVE-2024-30716",
+    "description": "Vulnérabilité de type déni de service dans postgresql 14 (donnée synthétique).",
+    "cvss": 7.5,
+    "severity": "high",
+    "affected_services": [
+      "SVC-050",
+      "SVC-028"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2022-02-09"
+  },
+  {
+    "cve_id": "CVE-2025-5088",
+    "description": "Vulnérabilité de type déni de service dans rdp 10.0 (donnée synthétique).",
+    "cvss": 10.0,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-025",
+      "SVC-022"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2023-12-10"
+  },
+  {
+    "cve_id": "CVE-2019-33225",
+    "description": "Vulnérabilité de type contournement d'authentification dans ldap openldap-2.4 (donnée synthétique).",
+    "cvss": 5.1,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-040"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2023-11-02"
+  },
+  {
+    "cve_id": "CVE-2020-41236",
+    "description": "Vulnérabilité de type déni de service dans elasticsearch 7.17 (donnée synthétique).",
+    "cvss": 5.5,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-059"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2025-05-29"
+  },
+  {
+    "cve_id": "CVE-2024-17423",
+    "description": "Vulnérabilité de type exécution de code à distance dans nginx 1.22 (donnée synthétique).",
+    "cvss": 6.0,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-002",
+      "SVC-058"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2021-12-27"
+  },
+  {
+    "cve_id": "CVE-2020-46878",
+    "description": "Vulnérabilité de type fuite d'informations dans elasticsearch 7.10 (donnée synthétique).",
+    "cvss": 6.6,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-058",
+      "SVC-026"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2024-05-12"
+  },
+  {
+    "cve_id": "CVE-2022-27470",
+    "description": "Vulnérabilité de type contournement d'authentification dans rabbitmq 3.11 (donnée synthétique).",
+    "cvss": 3.8,
+    "severity": "low",
+    "affected_services": [
+      "SVC-035"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2024-05-28"
+  },
+  {
+    "cve_id": "CVE-2019-38174",
+    "description": "Vulnérabilité de type contournement d'authentification dans elasticsearch 8.11 (donnée synthétique).",
+    "cvss": 7.5,
+    "severity": "high",
+    "affected_services": [
+      "SVC-060",
+      "SVC-023",
+      "SVC-022"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2020-01-07"
+  },
+  {
+    "cve_id": "CVE-2021-36037",
+    "description": "Vulnérabilité de type déni de service dans apache 2.4.58 (donnée synthétique).",
+    "cvss": 5.7,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-006",
+      "SVC-054"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2019-06-11"
+  },
+  {
+    "cve_id": "CVE-2022-44301",
+    "description": "Vulnérabilité de type exécution de code à distance dans dns bind-9.18 (donnée synthétique).",
+    "cvss": 7.6,
+    "severity": "high",
+    "affected_services": [
+      "SVC-020"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2019-12-14"
+  },
+  {
+    "cve_id": "CVE-2024-29703",
+    "description": "Vulnérabilité de type exécution de code à distance dans tomcat 10.1 (donnée synthétique).",
+    "cvss": 2.3,
+    "severity": "low",
+    "affected_services": [
+      "SVC-009"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2024-06-26"
+  },
+  {
+    "cve_id": "CVE-2022-5128",
+    "description": "Vulnérabilité de type contournement d'authentification dans ldap ad-ldap-2019 (donnée synthétique).",
+    "cvss": 6.3,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-042",
+      "SVC-020",
+      "SVC-032"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2022-10-21"
+  },
+  {
+    "cve_id": "CVE-2019-23132",
+    "description": "Vulnérabilité de type fuite d'informations dans rdp 10.1 (donnée synthétique).",
+    "cvss": 2.9,
+    "severity": "low",
+    "affected_services": [
+      "SVC-026"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2025-01-06"
+  },
+  {
+    "cve_id": "CVE-2020-49565",
+    "description": "Vulnérabilité de type élévation de privilèges dans openssh 9.3 (donnée synthétique).",
+    "cvss": 2.3,
+    "severity": "low",
+    "affected_services": [
+      "SVC-015",
+      "SVC-060",
+      "SVC-005"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2019-07-07"
+  },
+  {
+    "cve_id": "CVE-2020-46960",
+    "description": "Vulnérabilité de type exécution de code à distance dans nginx 1.18 (donnée synthétique).",
+    "cvss": 3.4,
+    "severity": "low",
+    "affected_services": [
+      "SVC-001"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2020-02-03"
+  },
+  {
+    "cve_id": "CVE-2022-41057",
+    "description": "Vulnérabilité de type exécution de code à distance dans mssql 2022 (donnée synthétique).",
+    "cvss": 6.7,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-054"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2021-06-22"
+  },
+  {
+    "cve_id": "CVE-2019-14280",
+    "description": "Vulnérabilité de type contournement d'authentification dans vpn openvpn-2.4 (donnée synthétique).",
+    "cvss": 8.7,
+    "severity": "high",
+    "affected_services": [
+      "SVC-022",
+      "SVC-052"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2025-06-17"
+  },
+  {
+    "cve_id": "CVE-2023-10000",
+    "description": "Vulnérabilité de type exécution de code à distance dans mssql 2022 (donnée synthétique).",
+    "cvss": 3.7,
+    "severity": "low",
+    "affected_services": [
+      "SVC-054",
+      "SVC-051"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2020-05-09"
+  },
+  {
+    "cve_id": "CVE-2021-10256",
+    "description": "Vulnérabilité de type élévation de privilèges dans iis 10.0 (donnée synthétique).",
+    "cvss": 5.0,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-011",
+      "SVC-045"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2019-06-16"
+  },
+  {
+    "cve_id": "CVE-2020-7551",
+    "description": "Vulnérabilité de type contournement d'authentification dans rdp 10.0 (donnée synthétique).",
+    "cvss": 2.1,
+    "severity": "low",
+    "affected_services": [
+      "SVC-025",
+      "SVC-050",
+      "SVC-011"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2020-01-01"
+  },
+  {
+    "cve_id": "CVE-2024-43713",
+    "description": "Vulnérabilité de type contournement d'authentification dans mongodb 7.0 (donnée synthétique).",
+    "cvss": 7.5,
+    "severity": "high",
+    "affected_services": [
+      "SVC-057",
+      "SVC-019",
+      "SVC-027"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2022-01-14"
+  },
+  {
+    "cve_id": "CVE-2023-30518",
+    "description": "Vulnérabilité de type exécution de code à distance dans smtp postfix-3.4 (donnée synthétique).",
+    "cvss": 6.9,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-016",
+      "SVC-012"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2019-12-27"
+  },
+  {
+    "cve_id": "CVE-2024-20739",
+    "description": "Vulnérabilité de type élévation de privilèges dans rdp 11.0 (donnée synthétique).",
+    "cvss": 6.5,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-027",
+      "SVC-001"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2020-01-27"
+  },
+  {
+    "cve_id": "CVE-2023-24717",
+    "description": "Vulnérabilité de type élévation de privilèges dans redis 7.0 (donnée synthétique).",
+    "cvss": 8.2,
+    "severity": "high",
+    "affected_services": [
+      "SVC-033",
+      "SVC-015",
+      "SVC-030"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2020-09-03"
+  },
+  {
+    "cve_id": "CVE-2024-32091",
+    "description": "Vulnérabilité de type exécution de code à distance dans iis 10.1 (donnée synthétique).",
+    "cvss": 7.4,
+    "severity": "high",
+    "affected_services": [
+      "SVC-012",
+      "SVC-011"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2021-05-08"
+  },
+  {
+    "cve_id": "CVE-2022-17474",
+    "description": "Vulnérabilité de type contournement d'authentification dans ldap openldap-2.4 (donnée synthétique).",
+    "cvss": 9.1,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-040",
+      "SVC-052"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2025-01-10"
+  },
+  {
+    "cve_id": "CVE-2020-11357",
+    "description": "Vulnérabilité de type exécution de code à distance dans redis 6.2 (donnée synthétique).",
+    "cvss": 6.1,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-032"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2025-08-24"
+  },
+  {
+    "cve_id": "CVE-2023-22362",
+    "description": "Vulnérabilité de type déni de service dans openssh 7.6 (donnée synthétique).",
+    "cvss": 7.4,
+    "severity": "high",
+    "affected_services": [
+      "SVC-013",
+      "SVC-048"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2021-07-21"
+  },
+  {
+    "cve_id": "CVE-2019-16539",
+    "description": "Vulnérabilité de type élévation de privilèges dans mongodb 6.0 (donnée synthétique).",
+    "cvss": 5.0,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-056",
+      "SVC-013"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2019-08-11"
+  },
+  {
+    "cve_id": "CVE-2022-10498",
+    "description": "Vulnérabilité de type élévation de privilèges dans elasticsearch 8.11 (donnée synthétique).",
+    "cvss": 6.9,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-060"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2021-03-06"
+  },
+  {
+    "cve_id": "CVE-2024-24500",
+    "description": "Vulnérabilité de type fuite d'informations dans openssh 7.6 (donnée synthétique).",
+    "cvss": 3.0,
+    "severity": "low",
+    "affected_services": [
+      "SVC-013",
+      "SVC-022"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2024-03-21"
+  },
+  {
+    "cve_id": "CVE-2022-28408",
+    "description": "Vulnérabilité de type déni de service dans postgresql 12 (donnée synthétique).",
+    "cvss": 4.7,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-049"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2020-11-27"
+  },
+  {
+    "cve_id": "CVE-2023-37225",
+    "description": "Vulnérabilité de type fuite d'informations dans apache 2.4.58 (donnée synthétique).",
+    "cvss": 5.3,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-006"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2025-08-20"
+  },
+  {
+    "cve_id": "CVE-2022-31327",
+    "description": "Vulnérabilité de type élévation de privilèges dans nginx 1.18 (donnée synthétique).",
+    "cvss": 5.4,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-001",
+      "SVC-047"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2021-06-29"
+  },
+  {
+    "cve_id": "CVE-2023-10762",
+    "description": "Vulnérabilité de type exécution de code à distance dans elasticsearch 7.10 (donnée synthétique).",
+    "cvss": 9.8,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-058",
+      "SVC-001",
+      "SVC-027"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2024-08-27"
+  },
+  {
+    "cve_id": "CVE-2019-28898",
+    "description": "Vulnérabilité de type exécution de code à distance dans rdp 10.1 (donnée synthétique).",
+    "cvss": 8.4,
+    "severity": "high",
+    "affected_services": [
+      "SVC-026",
+      "SVC-031",
+      "SVC-052"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2025-04-06"
+  },
+  {
+    "cve_id": "CVE-2025-1814",
+    "description": "Vulnérabilité de type élévation de privilèges dans openssh 8.9 (donnée synthétique).",
+    "cvss": 4.9,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-014",
+      "SVC-009"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2024-05-19"
+  },
+  {
+    "cve_id": "CVE-2024-20977",
+    "description": "Vulnérabilité de type fuite d'informations dans mysql 5.7 (donnée synthétique).",
+    "cvss": 5.7,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-046"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2024-02-07"
+  },
+  {
+    "cve_id": "CVE-2022-10084",
+    "description": "Vulnérabilité de type contournement d'authentification dans iis 10.1 (donnée synthétique).",
+    "cvss": 9.0,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-012",
+      "SVC-051"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2019-10-17"
+  },
+  {
+    "cve_id": "CVE-2022-46269",
+    "description": "Vulnérabilité de type déni de service dans rabbitmq 3.8 (donnée synthétique).",
+    "cvss": 4.4,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-034",
+      "SVC-003"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2025-06-14"
+  },
+  {
+    "cve_id": "CVE-2025-14575",
+    "description": "Vulnérabilité de type exécution de code à distance dans ldap openldap-2.4 (donnée synthétique).",
+    "cvss": 9.0,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-040"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2023-01-30"
+  },
+  {
+    "cve_id": "CVE-2019-8272",
+    "description": "Vulnérabilité de type déni de service dans vpn openvpn-2.6 (donnée synthétique).",
+    "cvss": 7.0,
+    "severity": "high",
+    "affected_services": [
+      "SVC-024",
+      "SVC-030"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2019-10-02"
+  },
+  {
+    "cve_id": "CVE-2023-47487",
+    "description": "Vulnérabilité de type élévation de privilèges dans tomcat 10.1 (donnée synthétique).",
+    "cvss": 9.9,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-009"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2025-07-04"
+  },
+  {
+    "cve_id": "CVE-2025-47061",
+    "description": "Vulnérabilité de type élévation de privilèges dans postgresql 12 (donnée synthétique).",
+    "cvss": 8.0,
+    "severity": "high",
+    "affected_services": [
+      "SVC-049"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2024-08-24"
+  },
+  {
+    "cve_id": "CVE-2024-28717",
+    "description": "Vulnérabilité de type contournement d'authentification dans apache 2.4.41 (donnée synthétique).",
+    "cvss": 5.0,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-004",
+      "SVC-005"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2020-05-17"
+  },
+  {
+    "cve_id": "CVE-2022-47519",
+    "description": "Vulnérabilité de type contournement d'authentification dans kerberos mit-1.20 (donnée synthétique).",
+    "cvss": 9.2,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-044",
+      "SVC-053",
+      "SVC-035"
+    ],
+    "exploit_available": false,
+    "patch_available": false,
+    "published": "2019-09-26"
+  },
+  {
+    "cve_id": "CVE-2020-31007",
+    "description": "Vulnérabilité de type élévation de privilèges dans apache 2.4.58 (donnée synthétique).",
+    "cvss": 5.1,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-006"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2020-03-23"
+  },
+  {
+    "cve_id": "CVE-2020-19084",
+    "description": "Vulnérabilité de type élévation de privilèges dans kerberos ad-krb-2019 (donnée synthétique).",
+    "cvss": 3.2,
+    "severity": "low",
+    "affected_services": [
+      "SVC-045"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2019-04-03"
+  },
+  {
+    "cve_id": "CVE-2021-28298",
+    "description": "Vulnérabilité de type contournement d'authentification dans elasticsearch 8.11 (donnée synthétique).",
+    "cvss": 4.8,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-060",
+      "SVC-009",
+      "SVC-031"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2021-02-13"
+  },
+  {
+    "cve_id": "CVE-2019-2444",
+    "description": "Vulnérabilité de type déni de service dans mssql 2022 (donnée synthétique).",
+    "cvss": 9.6,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-054"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2022-08-29"
+  },
+  {
+    "cve_id": "CVE-2022-39886",
+    "description": "Vulnérabilité de type fuite d'informations dans mssql 2022 (donnée synthétique).",
+    "cvss": 5.7,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-054",
+      "SVC-036",
+      "SVC-029"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2020-12-04"
+  },
+  {
+    "cve_id": "CVE-2025-18039",
+    "description": "Vulnérabilité de type déni de service dans redis 5.0 (donnée synthétique).",
+    "cvss": 5.0,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-031"
+    ],
+    "exploit_available": false,
+    "patch_available": true,
+    "published": "2022-12-17"
+  },
+  {
+    "cve_id": "CVE-2021-30879",
+    "description": "Vulnérabilité de type fuite d'informations dans ldap openldap-2.4 (donnée synthétique).",
+    "cvss": 9.4,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-040"
+    ],
+    "exploit_available": true,
+    "patch_available": false,
+    "published": "2020-09-20"
+  },
+  {
+    "cve_id": "CVE-2020-16591",
+    "description": "Vulnérabilité de type fuite d'informations dans nginx 1.24 (donnée synthétique).",
+    "cvss": 10.0,
+    "severity": "critical",
+    "affected_services": [
+      "SVC-003"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2021-01-25"
+  },
+  {
+    "cve_id": "CVE-2020-37863",
+    "description": "Vulnérabilité de type déni de service dans kerberos mit-1.18 (donnée synthétique).",
+    "cvss": 4.5,
+    "severity": "medium",
+    "affected_services": [
+      "SVC-043"
+    ],
+    "exploit_available": true,
+    "patch_available": true,
+    "published": "2020-10-27"
+  }
+]
