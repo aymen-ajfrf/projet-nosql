@@ -1,5 +1,7 @@
 # Analyse des chemins d'attaque (MongoDB + Neo4j)
 
+**Auteur :** Aymen Ajafari
+
 L'application simule le réseau d'une entreprise. Elle montre par quels chemins un
 attaquant peut aller d'un poste compromis jusqu'aux serveurs sensibles, et ce que
 change la coupure d'un lien ou l'isolement d'une machine.
